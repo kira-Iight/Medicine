@@ -425,7 +425,14 @@ def best_threshold(y, s):
     last_of_tie = np.r_[ss[1:] != ss[:-1], True]
     macro = np.where(last_of_tie, macro, -1)
     i = int(np.argmax(macro))
-    thr = ss[i] if i == len(ss) - 1 else (ss[i] + ss[i + 1]) / 2
+    if i == len(ss) - 1:
+        # Prediction uses a strict comparison. Include every minimum-score tie.
+        dtype = ss.dtype.type if np.issubdtype(ss.dtype, np.floating) else np.float64
+        thr = np.nextafter(dtype(ss[i]), dtype(-np.inf))
+    else:
+        thr = (float(ss[i]) + float(ss[i + 1])) / 2
+        if ss.dtype.type(thr) >= ss[i]:
+            thr = ss[i + 1]
     return float(thr), float(macro[i])
 
 
