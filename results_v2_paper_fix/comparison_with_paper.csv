@@ -1,0 +1,849 @@
+﻿place,file,row,column,paper,new,diff,changed
+"Table 2, A",metrics_A.csv,Blend_global_full,AUROC,0.925686,0.9258166750387268,0.00013067503872676856,False
+"Table 2, A",metrics_A.csv,Blend_global_full,AUPRC,0.489614,0.4903568345738357,0.0007428345738357267,False
+"Table 2, A",metrics_A.csv,Blend_global_full,AUPRC 95% CI,[0.460; 0.518],[0.460; 0.518],,False
+"Table 2, A",metrics_A.csv,ClusterBP_full,AUROC,0.925321,0.9253414467277418,2.044672774181855e-05,False
+"Table 2, A",metrics_A.csv,ClusterBP_full,AUPRC,0.487768,0.4875812872356083,-0.00018671276439169437,False
+"Table 2, A",metrics_A.csv,ClusterBP_full,AUPRC 95% CI,[0.458; 0.517],[0.457; 0.516],,True
+"Table 2, A",metrics_A.csv,XGB_full,AUROC,0.92556,0.9255203869458852,-3.9613054114817636e-05,False
+"Table 2, A",metrics_A.csv,XGB_full,AUPRC,0.487459,0.4875584892042643,9.948920426433583e-05,True
+"Table 2, A",metrics_A.csv,XGB_full,AUPRC 95% CI,[0.457; 0.517],[0.457; 0.516],,True
+"Table 2, A",metrics_A.csv,Blend_simple_full,AUROC,0.923969,0.9240711327975978,0.00010213279759774263,False
+"Table 2, A",metrics_A.csv,Blend_simple_full,AUPRC,0.482992,0.4830182469760019,2.624697600189796e-05,False
+"Table 2, A",metrics_A.csv,Blend_simple_full,AUPRC 95% CI,[0.453; 0.511],[0.453; 0.511],,False
+"Table 2, A",metrics_A.csv,XGB_bp,AUROC,0.923202,0.9231448498791188,-5.715012088114424e-05,False
+"Table 2, A",metrics_A.csv,XGB_bp,AUPRC,0.472245,0.473487007305777,0.0012420073057769487,True
+"Table 2, A",metrics_A.csv,XGB_bp,AUPRC 95% CI,[0.442; 0.501],[0.442; 0.501],,False
+"Table 2, A",metrics_A.csv,LR,AUROC,0.920527,0.9210773403664612,0.0005503403664611772,False
+"Table 2, A",metrics_A.csv,LR,AUPRC,0.463281,0.465877739266981,0.0025967392669810074,True
+"Table 2, A",metrics_A.csv,LR,AUPRC 95% CI,[0.433; 0.493],[0.435; 0.495],,True
+"Table 2, A",metrics_A.csv,Blend_global,AUROC,0.912061,0.913076724225175,0.001015724225175041,True
+"Table 2, A",metrics_A.csv,Blend_global,AUPRC,0.440914,0.443523653652941,0.002609653652941024,True
+"Table 2, A",metrics_A.csv,Blend_global,AUPRC 95% CI,[0.411; 0.468],[0.414; 0.471],,True
+"Table 2, A",metrics_A.csv,ClusterBP,AUROC,0.911564,0.912221352984917,0.0006573529849169812,False
+"Table 2, A",metrics_A.csv,ClusterBP,AUPRC,0.438419,0.4404433977480201,0.0020243977480201014,True
+"Table 2, A",metrics_A.csv,ClusterBP,AUPRC 95% CI,[0.408; 0.465],[0.410; 0.468],,True
+"Table 2, A",metrics_A.csv,Blend_simple,AUROC,0.912412,0.9131661218593308,0.0007541218593307697,True
+"Table 2, A",metrics_A.csv,Blend_simple,AUPRC,0.438401,0.4405448115328866,0.002143811532886619,True
+"Table 2, A",metrics_A.csv,Blend_simple,AUPRC 95% CI,[0.408; 0.466],[0.410; 0.468],,True
+"Table 2, A",metrics_A.csv,GRU,AUROC,0.907346,0.9073463478320164,3.4783201641186423e-07,False
+"Table 2, A",metrics_A.csv,GRU,AUPRC,0.43361,0.4336099327133845,-6.728661550159387e-08,False
+"Table 2, A",metrics_A.csv,GRU,AUPRC 95% CI,[0.404; 0.462],[0.404; 0.462],,False
+"Table 2, A",metrics_A.csv,XGB_paper6,AUROC,0.900089,0.9026108601919534,0.002521860191953329,True
+"Table 2, A",metrics_A.csv,XGB_paper6,AUPRC,0.371653,0.3795457821741423,0.007892782174142299,True
+"Table 2, A",metrics_A.csv,XGB_paper6,AUPRC 95% CI,[0.340; 0.401],[0.348; 0.408],,True
+"Table 2, A",metrics_A.csv,rule_maxSBP,AUROC,0.89191,0.8919101914058198,1.9140581986043514e-07,False
+"Table 2, A",metrics_A.csv,rule_maxSBP,AUPRC,0.31249,0.3124901112469802,1.1124698018338819e-07,False
+"Table 2, A",metrics_A.csv,rule_maxSBP,AUPRC 95% CI,[0.285; 0.340],[0.285; 0.340],,False
+"Table 2, A",metrics_A.csv,rule_persist,AUROC,0.705911,0.7059108633432419,-1.3665675802077004e-07,False
+"Table 2, A",metrics_A.csv,rule_persist,AUPRC,0.279153,0.279152543280838,-4.5671916198974927e-07,False
+"Table 2, A",metrics_A.csv,rule_persist,AUPRC 95% CI,[0.252; 0.306],[0.252; 0.306],,False
+"Table 2, B",metrics_B.csv,Blend_global_full,AUROC,0.935732,0.9357822856655674,5.028566556741776e-05,False
+"Table 2, B",metrics_B.csv,Blend_global_full,AUPRC,0.713742,0.7134221634753629,-0.0003198365246370738,True
+"Table 2, B",metrics_B.csv,Blend_global_full,AUPRC 95% CI,[0.697; 0.730],[0.697; 0.729],,True
+"Table 2, B",metrics_B.csv,ClusterBP_full,AUROC,0.935554,0.9355252673689324,-2.8732631067618364e-05,False
+"Table 2, B",metrics_B.csv,ClusterBP_full,AUPRC,0.713048,0.7126466066260131,-0.00040139337398692465,False
+"Table 2, B",metrics_B.csv,ClusterBP_full,AUPRC 95% CI,[0.696; 0.729],[0.696; 0.729],,False
+"Table 2, B",metrics_B.csv,XGB_full,AUROC,0.935184,0.9352698190138784,8.581901387838542e-05,False
+"Table 2, B",metrics_B.csv,XGB_full,AUPRC,0.711516,0.7112837962097817,-0.00023220379021837712,True
+"Table 2, B",metrics_B.csv,XGB_full,AUPRC 95% CI,[0.695; 0.728],[0.695; 0.728],,False
+"Table 2, B",metrics_B.csv,Blend_simple_full,AUROC,0.933854,0.9338953403661532,4.1340366153219676e-05,False
+"Table 2, B",metrics_B.csv,Blend_simple_full,AUPRC,0.707129,0.70666533675159,-0.0004636632484099623,False
+"Table 2, B",metrics_B.csv,Blend_simple_full,AUPRC 95% CI,[0.691; 0.723],[0.690; 0.722],,True
+"Table 2, B",metrics_B.csv,XGB_bp,AUROC,0.934393,0.9345050363315744,0.00011203633157441661,True
+"Table 2, B",metrics_B.csv,XGB_bp,AUPRC,0.704661,0.7046632425611002,2.2425611002629964e-06,False
+"Table 2, B",metrics_B.csv,XGB_bp,AUPRC 95% CI,[0.688; 0.721],[0.688; 0.721],,False
+"Table 2, B",metrics_B.csv,LR,AUROC,0.925009,0.924978356456902,-3.0643543098007875e-05,False
+"Table 2, B",metrics_B.csv,LR,AUPRC,0.674233,0.6742607566487376,2.775664873766459e-05,False
+"Table 2, B",metrics_B.csv,LR,AUPRC 95% CI,[0.657; 0.691],[0.657; 0.691],,False
+"Table 2, B",metrics_B.csv,GRU,AUROC,0.920613,0.9206126938989276,-3.061010723781621e-07,False
+"Table 2, B",metrics_B.csv,GRU,AUPRC,0.665866,0.6658657387044337,-2.612955662950611e-07,False
+"Table 2, B",metrics_B.csv,GRU,AUPRC 95% CI,[0.649; 0.683],[0.649; 0.683],,False
+"Table 2, B",metrics_B.csv,Blend_global,AUROC,0.920827,0.9208514030643972,2.4403064397215957e-05,False
+"Table 2, B",metrics_B.csv,Blend_global,AUPRC,0.664645,0.6644633071339866,-0.0001816928660134387,True
+"Table 2, B",metrics_B.csv,Blend_global,AUPRC 95% CI,[0.648; 0.682],[0.648; 0.682],,False
+"Table 2, B",metrics_B.csv,ClusterBP,AUROC,0.919872,0.9196608634682376,-0.00021113653176241254,False
+"Table 2, B",metrics_B.csv,ClusterBP,AUPRC,0.663182,0.6620094161813195,-0.0011725838186805726,True
+"Table 2, B",metrics_B.csv,ClusterBP,AUPRC 95% CI,[0.646; 0.680],[0.645; 0.679],,True
+"Table 2, B",metrics_B.csv,Blend_simple,AUROC,0.917008,0.9174887384206896,0.00048073842068951933,False
+"Table 2, B",metrics_B.csv,Blend_simple,AUPRC,0.648357,0.6497443246163507,0.0013873246163507158,True
+"Table 2, B",metrics_B.csv,Blend_simple,AUPRC 95% CI,[0.630; 0.666],[0.632; 0.668],,True
+"Table 2, B",metrics_B.csv,XGB_paper6,AUROC,0.869393,0.8709345930377126,0.0015415930377126186,True
+"Table 2, B",metrics_B.csv,XGB_paper6,AUPRC,0.537452,0.540127273037378,0.002675273037377912,True
+"Table 2, B",metrics_B.csv,XGB_paper6,AUPRC 95% CI,[0.517; 0.556],[0.519; 0.560],,True
+"Table 2, B",metrics_B.csv,rule_persist,AUROC,0.78654,0.7865401206705401,1.2067054011577483e-07,False
+"Table 2, B",metrics_B.csv,rule_persist,AUPRC,0.491048,0.4910484104070924,4.104070924215719e-07,False
+"Table 2, B",metrics_B.csv,rule_persist,AUPRC 95% CI,[0.473; 0.509],[0.473; 0.509],,False
+"Table 2, B",metrics_B.csv,rule_maxSBP,AUROC,0.787008,0.7870081216513245,1.2165132445840499e-07,False
+"Table 2, B",metrics_B.csv,rule_maxSBP,AUPRC,0.352214,0.3522139123137605,-8.768623954713561e-08,False
+"Table 2, B",metrics_B.csv,rule_maxSBP,AUPRC 95% CI,[0.334; 0.371],[0.334; 0.371],,False
+"Tables 2 and D1, A",moe_metrics_A.csv,Gate_pheno,AUROC,0.926126,0.9261187163278164,-7.283672183611145e-06,False
+"Tables 2 and D1, A",moe_metrics_A.csv,Gate_pheno,AUPRC,0.490728,0.4908634792526847,0.0001354792526847004,False
+"Tables 2 and D1, A",moe_metrics_A.csv,Gate_pheno,AUPRC 95% CI,[0.461; 0.519],[0.460; 0.519],,True
+"Tables 2 and D1, A",moe_metrics_A.csv,Stack_global,AUROC,0.926055,0.92605907944844,4.079448440053035e-06,False
+"Tables 2 and D1, A",moe_metrics_A.csv,Stack_global,AUPRC,0.490513,0.4907307006342343,0.00021770063423431907,False
+"Tables 2 and D1, A",moe_metrics_A.csv,Stack_global,AUPRC 95% CI,[0.461; 0.519],[0.460; 0.519],,True
+"Tables 2 and D1, A",moe_metrics_A.csv,MoE_gate,AUROC,0.926003,0.92609268048093,8.968048092994341e-05,False
+"Tables 2 and D1, A",moe_metrics_A.csv,MoE_gate,AUPRC,0.489889,0.4897907229535548,-9.827704644521651e-05,False
+"Tables 2 and D1, A",moe_metrics_A.csv,MoE_gate,AUPRC 95% CI,[0.460; 0.519],[0.459; 0.518],,True
+"Tables 2 and D1, A",moe_metrics_A.csv,Blend_global_full,AUROC,0.925686,0.9258166750387268,0.00013067503872676856,False
+"Tables 2 and D1, A",moe_metrics_A.csv,Blend_global_full,AUPRC,0.489614,0.4903568345738357,0.0007428345738357267,False
+"Tables 2 and D1, A",moe_metrics_A.csv,Blend_global_full,AUPRC 95% CI,[0.460; 0.518],[0.460; 0.518],,False
+"Tables 2 and D1, A",moe_metrics_A.csv,ClusterBP_full,AUROC,0.925321,0.9253414467277418,2.044672774181855e-05,False
+"Tables 2 and D1, A",moe_metrics_A.csv,ClusterBP_full,AUPRC,0.487768,0.4875812872356083,-0.00018671276439169437,False
+"Tables 2 and D1, A",moe_metrics_A.csv,ClusterBP_full,AUPRC 95% CI,[0.458; 0.517],[0.457; 0.516],,True
+"Tables 2 and D1, A",moe_metrics_A.csv,XGB_full,AUROC,0.92556,0.9255203869458852,-3.9613054114817636e-05,False
+"Tables 2 and D1, A",moe_metrics_A.csv,XGB_full,AUPRC,0.487459,0.4875584892042643,9.948920426433583e-05,True
+"Tables 2 and D1, A",moe_metrics_A.csv,XGB_full,AUPRC 95% CI,[0.457; 0.517],[0.457; 0.516],,True
+"Tables 2 and D1, A",moe_metrics_A.csv,Residual_global,AUROC,0.921959,0.9221307028289376,0.00017170282893763655,False
+"Tables 2 and D1, A",moe_metrics_A.csv,Residual_global,AUPRC,0.476447,0.4766742001541622,0.000227200154162166,True
+"Tables 2 and D1, A",moe_metrics_A.csv,Residual_global,AUPRC 95% CI,[0.446; 0.504],[0.446; 0.505],,True
+"Tables 2 and D1, A",moe_metrics_A.csv,ResidualMoE,AUROC,0.920942,0.9209392365609026,-2.763439097441811e-06,False
+"Tables 2 and D1, A",moe_metrics_A.csv,ResidualMoE,AUPRC,0.472607,0.4726170457526003,1.004575260027396e-05,False
+"Tables 2 and D1, A",moe_metrics_A.csv,ResidualMoE,AUPRC 95% CI,[0.442; 0.501],[0.442; 0.500],,True
+"Tables 2 and D1, A",moe_metrics_A.csv,GRU,AUROC,0.907346,0.9073463478320164,3.4783201641186423e-07,False
+"Tables 2 and D1, A",moe_metrics_A.csv,GRU,AUPRC,0.43361,0.4336099327133845,-6.728661550159387e-08,False
+"Tables 2 and D1, A",moe_metrics_A.csv,GRU,AUPRC 95% CI,[0.404; 0.462],[0.404; 0.462],,False
+"Tables 2 and D1, B",moe_metrics_B.csv,Gate_pheno,AUROC,0.935853,0.9359231287344956,7.01287344955226e-05,False
+"Tables 2 and D1, B",moe_metrics_B.csv,Gate_pheno,AUPRC,0.71384,0.7134807339347541,-0.0003592660652459445,True
+"Tables 2 and D1, B",moe_metrics_B.csv,Gate_pheno,AUPRC 95% CI,[0.697; 0.730],[0.697; 0.730],,False
+"Tables 2 and D1, B",moe_metrics_B.csv,Stack_global,AUROC,0.935839,0.9359112551956462,7.22551956462425e-05,False
+"Tables 2 and D1, B",moe_metrics_B.csv,Stack_global,AUPRC,0.713839,0.7134544142617414,-0.00038458573825861375,True
+"Tables 2 and D1, B",moe_metrics_B.csv,Stack_global,AUPRC 95% CI,[0.697; 0.730],[0.697; 0.729],,True
+"Tables 2 and D1, B",moe_metrics_B.csv,Blend_global_full,AUROC,0.935732,0.9357822856655674,5.028566556741776e-05,False
+"Tables 2 and D1, B",moe_metrics_B.csv,Blend_global_full,AUPRC,0.713742,0.7134221634753629,-0.0003198365246370738,True
+"Tables 2 and D1, B",moe_metrics_B.csv,Blend_global_full,AUPRC 95% CI,[0.697; 0.730],[0.697; 0.729],,True
+"Tables 2 and D1, B",moe_metrics_B.csv,MoE_gate,AUROC,0.935606,0.9356406023625944,3.460236259433813e-05,False
+"Tables 2 and D1, B",moe_metrics_B.csv,MoE_gate,AUPRC,0.713123,0.7126490645766478,-0.00047393542335216754,False
+"Tables 2 and D1, B",moe_metrics_B.csv,MoE_gate,AUPRC 95% CI,[0.696; 0.729],[0.696; 0.729],,False
+"Tables 2 and D1, B",moe_metrics_B.csv,ClusterBP_full,AUROC,0.935554,0.9355252673689324,-2.8732631067618364e-05,False
+"Tables 2 and D1, B",moe_metrics_B.csv,ClusterBP_full,AUPRC,0.713048,0.7126466066260131,-0.00040139337398692465,False
+"Tables 2 and D1, B",moe_metrics_B.csv,ClusterBP_full,AUPRC 95% CI,[0.696; 0.729],[0.696; 0.729],,False
+"Tables 2 and D1, B",moe_metrics_B.csv,XGB_full,AUROC,0.935184,0.9352698190138784,8.581901387838542e-05,False
+"Tables 2 and D1, B",moe_metrics_B.csv,XGB_full,AUPRC,0.711516,0.7112837962097817,-0.00023220379021837712,True
+"Tables 2 and D1, B",moe_metrics_B.csv,XGB_full,AUPRC 95% CI,[0.695; 0.728],[0.695; 0.728],,False
+"Tables 2 and D1, B",moe_metrics_B.csv,Residual_global,AUROC,0.932643,0.932593919767357,-4.9080232643050614e-05,False
+"Tables 2 and D1, B",moe_metrics_B.csv,Residual_global,AUPRC,0.705026,0.7050537439626107,2.7743962610626838e-05,False
+"Tables 2 and D1, B",moe_metrics_B.csv,Residual_global,AUPRC 95% CI,[0.688; 0.721],[0.688; 0.721],,False
+"Tables 2 and D1, B",moe_metrics_B.csv,ResidualMoE,AUROC,0.932104,0.9320540116722243,-4.9988327775696284e-05,False
+"Tables 2 and D1, B",moe_metrics_B.csv,ResidualMoE,AUPRC,0.703683,0.703169224495513,-0.0005137755044869463,True
+"Tables 2 and D1, B",moe_metrics_B.csv,ResidualMoE,AUPRC 95% CI,[0.687; 0.720],[0.686; 0.719],,True
+"Tables 2 and D1, B",moe_metrics_B.csv,GRU,AUROC,0.920613,0.9206126938989276,-3.061010723781621e-07,False
+"Tables 2 and D1, B",moe_metrics_B.csv,GRU,AUPRC,0.665866,0.6658657387044337,-2.612955662950611e-07,False
+"Tables 2 and D1, B",moe_metrics_B.csv,GRU,AUPRC 95% CI,[0.649; 0.683],[0.649; 0.683],,False
+"Table D1, earlier codes",moe_metrics_OLD.csv,Stack_global,AUPRC,0.535915,0.5355181524175273,-0.0003968475824727147,False
+"Table D1, earlier codes",moe_metrics_OLD.csv,Gate_pheno,AUPRC,0.535709,0.5352750041602957,-0.0004339958397042709,True
+"Table D1, earlier codes",moe_metrics_OLD.csv,MoE_gate,AUPRC,0.535517,0.5352453673045584,-0.00027163269544161484,True
+"Table D1, earlier codes",moe_metrics_OLD.csv,XGB_full,AUPRC,0.534149,0.5338959287175016,-0.00025307128249840716,False
+"Table D1, earlier codes",moe_metrics_OLD.csv,Blend_global_full,AUPRC,0.533774,0.5331463049804857,-0.0006276950195143183,True
+"Table D1, earlier codes",moe_metrics_OLD.csv,ClusterBP_full,AUPRC,0.533323,0.5331317444029948,-0.0001912555970051688,False
+"Table D1, earlier codes",moe_metrics_OLD.csv,Residual_global,AUPRC,0.522159,0.5224897065194524,0.00033070651945232843,False
+"Table D1, earlier codes",moe_metrics_OLD.csv,ResidualMoE,AUPRC,0.516209,0.5160854596012956,-0.0001235403987044359,False
+"Table D1, earlier codes",moe_metrics_OLD.csv,GRU,AUPRC,0.472241,0.4722411462942285,1.4629422845358064e-07,False
+Tables 3 and E1,leakage/leakage_single.csv,A | correct protocol,AUPRC,0.487459,0.4875584892042643,9.948920426433583e-05,True
+Tables 3 and E1,leakage/leakage_single.csv,A | + random window split,AUPRC,0.584947,0.5848085437866051,-0.00013845621339492187,False
+Tables 3 and E1,leakage/leakage_single.csv,A | + random window split,ΔAUPRC,0.097488,0.0972500545823407,-0.00023794541765929933,False
+Tables 3 and E1,leakage/leakage_single.csv,A | + random window split,ΔAUPRC 95% CI,[0.091; 0.104],[0.091; 0.103],,True
+Tables 3 and E1,leakage/leakage_single.csv,A | + random window split,Δmacro_F1,0.038806,0.0395143024622314,0.0007083024622313999,True
+Tables 3 and E1,leakage/leakage_single.csv,A | + phenotypes fitted on all patients,AUPRC,0.487603,0.4874998725681808,-0.00010312743181922768,True
+Tables 3 and E1,leakage/leakage_single.csv,A | + phenotypes fitted on all patients,ΔAUPRC,0.000143,-5.861663608353052e-05,-0.00020161663608353052,True
+Tables 3 and E1,leakage/leakage_single.csv,A | + phenotypes fitted on all patients,ΔAUPRC 95% CI,[-0.001; 0.001],[-0.001; 0.001],,False
+Tables 3 and E1,leakage/leakage_single.csv,A | + phenotypes fitted on all patients,Δmacro_F1,-5.4e-05,0.0003931464986064,0.00044714649860640003,True
+Tables 3 and E1,leakage/leakage_single.csv,A | + phenotype from full history,AUPRC,0.49296,0.4921812576781061,-0.0007787423218938994,True
+Tables 3 and E1,leakage/leakage_single.csv,A | + phenotype from full history,ΔAUPRC,0.005501,0.0046227684738418,-0.0008782315261581996,True
+Tables 3 and E1,leakage/leakage_single.csv,A | + phenotype from full history,ΔAUPRC 95% CI,[0.003; 0.008],[0.002; 0.007],,True
+Tables 3 and E1,leakage/leakage_single.csv,A | + phenotype from full history,Δmacro_F1,0.000845,0.0018554989423323,0.0010104989423323,True
+Tables 3 and E1,leakage/leakage_single.csv,A | + no gap,AUPRC,0.543982,0.5436777129869997,-0.0003042870130002262,False
+Tables 3 and E1,leakage/leakage_single.csv,A | + no gap,ΔAUPRC,0.056523,0.0561192237827354,-0.0004037762172645967,True
+Tables 3 and E1,leakage/leakage_single.csv,A | + no gap,ΔAUPRC 95% CI,[0.050; 0.063],[0.050; 0.063],,False
+Tables 3 and E1,leakage/leakage_single.csv,A | + no gap,Δmacro_F1,0.019153,0.0194234694565209,0.0002704694565208998,False
+Tables 3 and E1,leakage/leakage_single.csv,A | + threshold tuned on test,AUPRC,0.487459,0.4875584892042643,9.948920426433583e-05,True
+Tables 3 and E1,leakage/leakage_single.csv,A | + threshold tuned on test,ΔAUPRC,0.0,0.0,0.0,False
+Tables 3 and E1,leakage/leakage_single.csv,A | + threshold tuned on test,ΔAUPRC 95% CI,[0.000; 0.000],[0.000; 0.000],,False
+Tables 3 and E1,leakage/leakage_single.csv,A | + threshold tuned on test,Δmacro_F1,0.001789,0.0025745174915385,0.0007855174915385001,True
+Tables 3 and E1,leakage/leakage_single.csv,A | + balanced test,AUPRC,0.927565,0.9276169320932788,5.193209327880588e-05,False
+Tables 3 and E1,leakage/leakage_single.csv,A | + balanced test,ΔAUPRC,0.440106,0.4400584428890144,-4.755711098558546e-05,False
+Tables 3 and E1,leakage/leakage_single.csv,A | + balanced test,ΔAUPRC 95% CI,[0.417; 0.463],[0.417; 0.463],,False
+Tables 3 and E1,leakage/leakage_single.csv,A | + balanced test,Δmacro_F1,0.12137,0.1234218107860272,0.002051810786027189,True
+Tables 3 and E1,leakage/leakage_single.csv,A | all errors combined,AUPRC,0.959325,0.9587665722558504,-0.0005584277441496033,False
+Tables 3 and E1,leakage/leakage_single.csv,A | all errors combined,ΔAUPRC,0.471866,0.4712080830515862,-0.0006579169484138281,True
+Tables 3 and E1,leakage/leakage_single.csv,A | all errors combined,ΔAUPRC 95% CI,[0.447; 0.498],[0.446; 0.498],,True
+Tables 3 and E1,leakage/leakage_single.csv,A | all errors combined,Δmacro_F1,0.165508,0.1654219237119036,-8.607628809639833e-05,True
+Tables 3 and E1,leakage/leakage_single.csv,B | correct protocol,AUPRC,0.711516,0.7112837962097817,-0.00023220379021837712,True
+Tables 3 and E1,leakage/leakage_single.csv,B | + random window split,AUPRC,0.777242,0.7770891141778944,-0.0001528858221055973,False
+Tables 3 and E1,leakage/leakage_single.csv,B | + random window split,ΔAUPRC,0.065726,0.0658053179681127,7.931796811269654e-05,False
+Tables 3 and E1,leakage/leakage_single.csv,B | + random window split,ΔAUPRC 95% CI,[0.062; 0.070],[0.062; 0.070],,False
+Tables 3 and E1,leakage/leakage_single.csv,B | + random window split,Δmacro_F1,0.029225,0.0290323426395568,-0.00019265736044320192,False
+Tables 3 and E1,leakage/leakage_single.csv,B | + phenotypes fitted on all patients,AUPRC,0.711557,0.7116468247805776,8.982478057761867e-05,False
+Tables 3 and E1,leakage/leakage_single.csv,B | + phenotypes fitted on all patients,ΔAUPRC,4.1e-05,0.0003630285707959,0.0003220285707959,False
+Tables 3 and E1,leakage/leakage_single.csv,B | + phenotypes fitted on all patients,ΔAUPRC 95% CI,[-0.001; 0.001],[-0.000; 0.001],,True
+Tables 3 and E1,leakage/leakage_single.csv,B | + phenotypes fitted on all patients,Δmacro_F1,-0.000105,-2.0606225254349297e-05,8.439377474565071e-05,False
+Tables 3 and E1,leakage/leakage_single.csv,B | + phenotype from full history,AUPRC,0.721629,0.7217137601375588,8.476013755887024e-05,False
+Tables 3 and E1,leakage/leakage_single.csv,B | + phenotype from full history,ΔAUPRC,0.010113,0.0104299639277771,0.0003169639277770999,False
+Tables 3 and E1,leakage/leakage_single.csv,B | + phenotype from full history,ΔAUPRC 95% CI,[0.008; 0.012],[0.009; 0.012],,True
+Tables 3 and E1,leakage/leakage_single.csv,B | + phenotype from full history,Δmacro_F1,0.004194,0.0044061905760739,0.0002121905760739005,False
+Tables 3 and E1,leakage/leakage_single.csv,B | + no gap,AUPRC,0.851881,0.8519385583513647,5.755835136467269e-05,False
+Tables 3 and E1,leakage/leakage_single.csv,B | + no gap,ΔAUPRC,0.140365,0.140654762141583,0.00028976214158302205,True
+Tables 3 and E1,leakage/leakage_single.csv,B | + no gap,ΔAUPRC 95% CI,[0.132; 0.149],[0.133; 0.149],,True
+Tables 3 and E1,leakage/leakage_single.csv,B | + no gap,Δmacro_F1,0.061042,0.0611349676815509,9.29676815508984e-05,False
+Tables 3 and E1,leakage/leakage_single.csv,B | + threshold tuned on test,AUPRC,0.711516,0.7112837962097817,-0.00023220379021837712,True
+Tables 3 and E1,leakage/leakage_single.csv,B | + threshold tuned on test,ΔAUPRC,0.0,0.0,0.0,False
+Tables 3 and E1,leakage/leakage_single.csv,B | + threshold tuned on test,ΔAUPRC 95% CI,[0.000; 0.000],[0.000; 0.000],,False
+Tables 3 and E1,leakage/leakage_single.csv,B | + threshold tuned on test,Δmacro_F1,0.000657,0.0006891651892257,3.216518922570001e-05,False
+Tables 3 and E1,leakage/leakage_single.csv,B | + balanced test,AUPRC,0.929632,0.929670919384882,3.8919384881985764e-05,False
+Tables 3 and E1,leakage/leakage_single.csv,B | + balanced test,ΔAUPRC,0.218116,0.2183871231751002,0.00027112317510019635,False
+Tables 3 and E1,leakage/leakage_single.csv,B | + balanced test,ΔAUPRC 95% CI,[0.207; 0.230],[0.207; 0.230],,False
+Tables 3 and E1,leakage/leakage_single.csv,B | + balanced test,Δmacro_F1,0.055195,0.0558159722323448,0.0006209722323448005,True
+Tables 3 and E1,leakage/leakage_single.csv,B | all errors combined,AUPRC,0.972421,0.9723541695092596,-6.683049074041048e-05,False
+Tables 3 and E1,leakage/leakage_single.csv,B | all errors combined,ΔAUPRC,0.260905,0.2610703732994778,0.0001653732994778001,False
+Tables 3 and E1,leakage/leakage_single.csv,B | all errors combined,ΔAUPRC 95% CI,[0.247; 0.276],[0.247; 0.276],,False
+Tables 3 and E1,leakage/leakage_single.csv,B | all errors combined,Δmacro_F1,0.109398,0.1089818008544427,-0.0004161991455572944,False
+"Table E1, on top",leakage/leakage_on_top.csv,"A | contribution of ""random window split"" on top of the others",ΔAUPRC,0.021284,0.0205911962129433,-0.0006928037870566998,False
+"Table E1, on top",leakage/leakage_on_top.csv,"A | contribution of ""phenotypes fitted on all patients"" on top of the others",ΔAUPRC,0.0,0.0,0.0,False
+"Table E1, on top",leakage/leakage_on_top.csv,"A | contribution of ""phenotype from full history"" on top of the others",ΔAUPRC,0.002176,0.001906073857794,-0.000269926142206,False
+"Table E1, on top",leakage/leakage_on_top.csv,"A | contribution of ""no gap"" on top of the others",ΔAUPRC,0.00389,0.0035891404508465,-0.0003008595491534997,False
+"Table E1, on top",leakage/leakage_on_top.csv,"A | contribution of ""threshold tuned on test"" on top of the others",ΔAUPRC,0.0,0.0,0.0,False
+"Table E1, on top",leakage/leakage_on_top.csv,"A | contribution of ""balanced test"" on top of the others",ΔAUPRC,0.328635,0.3281050533360886,-0.0005299466639114292,True
+"Table E1, on top",leakage/leakage_on_top.csv,"B | contribution of ""random window split"" on top of the others",ΔAUPRC,0.006796,0.0067801028141363,-1.589718586370026e-05,False
+"Table E1, on top",leakage/leakage_on_top.csv,"B | contribution of ""phenotypes fitted on all patients"" on top of the others",ΔAUPRC,0.0,0.0,0.0,False
+"Table E1, on top",leakage/leakage_on_top.csv,"B | contribution of ""phenotype from full history"" on top of the others",ΔAUPRC,0.001153,0.0012450609632251,9.206096322510009e-05,False
+"Table E1, on top",leakage/leakage_on_top.csv,"B | contribution of ""no gap"" on top of the others",ΔAUPRC,0.018823,0.0187407656277016,-8.223437229840092e-05,False
+"Table E1, on top",leakage/leakage_on_top.csv,"B | contribution of ""threshold tuned on test"" on top of the others",ΔAUPRC,0.0,0.0,0.0,False
+"Table E1, on top",leakage/leakage_on_top.csv,"B | contribution of ""balanced test"" on top of the others",ΔAUPRC,0.096536,0.0964740956878248,-6.190431217518999e-05,True
+"Section 5.2, lead over rule",leakage/leakage_vs_rule.csv,A | correct protocol,model AUPRC,0.487459,0.4875584892042643,9.948920426433583e-05,True
+"Section 5.2, lead over rule",leakage/leakage_vs_rule.csv,A | correct protocol,rule AUPRC,0.31249,0.3124901112469802,1.1124698018338819e-07,False
+"Section 5.2, lead over rule",leakage/leakage_vs_rule.csv,A | correct protocol,model lead over rule: ΔAUPRC,0.174969,0.1750683779572841,9.937795728409693e-05,False
+"Section 5.2, lead over rule",leakage/leakage_vs_rule.csv,A | correct protocol,ΔAUPRC 95% CI,[0.161; 0.188],[0.161; 0.188],,False
+"Section 5.2, lead over rule",leakage/leakage_vs_rule.csv,A | all errors combined,model AUPRC,0.959325,0.9587665722558504,-0.0005584277441496033,False
+"Section 5.2, lead over rule",leakage/leakage_vs_rule.csv,A | all errors combined,rule AUPRC,0.894905,0.8949054578921021,4.5789210212365816e-07,False
+"Section 5.2, lead over rule",leakage/leakage_vs_rule.csv,A | all errors combined,model lead over rule: ΔAUPRC,0.06442,0.0638611143637484,-0.000558885636251602,False
+"Section 5.2, lead over rule",leakage/leakage_vs_rule.csv,A | all errors combined,ΔAUPRC 95% CI,[0.058; 0.071],[0.057; 0.071],,True
+"Section 5.2, lead over rule",leakage/leakage_vs_rule.csv,B | correct protocol,model AUPRC,0.711516,0.7112837962097817,-0.00023220379021837712,True
+"Section 5.2, lead over rule",leakage/leakage_vs_rule.csv,B | correct protocol,rule AUPRC,0.352214,0.3522139123137605,-8.768623954713561e-08,False
+"Section 5.2, lead over rule",leakage/leakage_vs_rule.csv,B | correct protocol,model lead over rule: ΔAUPRC,0.359302,0.3590698838960211,-0.0002321161039788855,False
+"Section 5.2, lead over rule",leakage/leakage_vs_rule.csv,B | correct protocol,ΔAUPRC 95% CI,[0.345; 0.374],[0.344; 0.373],,True
+"Section 5.2, lead over rule",leakage/leakage_vs_rule.csv,B | all errors combined,model AUPRC,0.972421,0.9723541695092596,-6.683049074041048e-05,False
+"Section 5.2, lead over rule",leakage/leakage_vs_rule.csv,B | all errors combined,rule AUPRC,0.794838,0.7948379436722215,-5.632777855257842e-08,False
+"Section 5.2, lead over rule",leakage/leakage_vs_rule.csv,B | all errors combined,model lead over rule: ΔAUPRC,0.177583,0.1775162258370379,-6.677416296207994e-05,False
+"Section 5.2, lead over rule",leakage/leakage_vs_rule.csv,B | all errors combined,ΔAUPRC 95% CI,[0.167; 0.189],[0.167; 0.189],,False
+Table A3,metrics_A_with33902.csv,XGB_full,AUROC,0.894716,0.8942768141066509,-0.0004391858933490145,True
+Table A3,metrics_A_with33902.csv,XGB_full,AUPRC,0.453963,0.453498145647404,-0.0004648543525960225,True
+Table A3,metrics_A_with33902.csv,LR,AUROC,0.879646,0.8799078268632047,0.00026182686320463944,False
+Table A3,metrics_A_with33902.csv,LR,AUPRC,0.417839,0.4208142722675058,0.0029752722675057686,True
+Table A3,metrics_A_with33902.csv,rule_maxSBP,AUROC,0.825886,0.8258860764293807,7.642938071317218e-08,False
+Table A3,metrics_A_with33902.csv,rule_maxSBP,AUPRC,0.283091,0.2830914801571668,4.801571668044957e-07,False
+Table A3,metrics_A_with33902.csv,rule_persist,AUROC,0.690975,0.6909750007936051,7.936050705481534e-10,False
+Table A3,metrics_A_with33902.csv,rule_persist,AUPRC,0.265031,0.2650309245272315,-7.547276853481222e-08,False
+Table A3,metrics_B_with33810.csv,XGB_full,AUROC,0.912346,0.9126019411770764,0.00025594117707639086,True
+Table A3,metrics_B_with33810.csv,XGB_full,AUPRC,0.686046,0.6861757136353244,0.00012971363532432445,False
+Table A3,metrics_B_with33810.csv,LR,AUROC,0.902037,0.9020555080389214,1.850803892144981e-05,False
+Table A3,metrics_B_with33810.csv,LR,AUPRC,0.65363,0.6536824333810568,5.24333810567601e-05,False
+Table A3,metrics_B_with33810.csv,rule_persist,AUROC,0.766159,0.766158685422749,-3.1457725102601586e-07,False
+Table A3,metrics_B_with33810.csv,rule_persist,AUPRC,0.471582,0.4715820729381096,7.293810960762315e-08,False
+Table A3,metrics_B_with33810.csv,rule_maxSBP,AUROC,0.770157,0.7701572745081431,2.7450814310547855e-07,False
+Table A3,metrics_B_with33810.csv,rule_maxSBP,AUPRC,0.351305,0.3513053449038044,3.449038044056607e-07,False
+Table A3,metrics_B_no33601.csv,XGB_full,AUROC,0.935153,0.9351942641322012,4.126413220117975e-05,False
+Table A3,metrics_B_no33601.csv,XGB_full,AUPRC,0.710472,0.7111589461873364,0.0006869461873364457,True
+Table A3,metrics_B_no33601.csv,LR,AUROC,0.924936,0.9249462643126336,1.0264312633623263e-05,False
+Table A3,metrics_B_no33601.csv,LR,AUPRC,0.673828,0.6737668046766572,-6.119532334281086e-05,False
+Table A3,metrics_B_no33601.csv,rule_persist,AUROC,0.786472,0.7864723020772773,3.0207727730324763e-07,False
+Table A3,metrics_B_no33601.csv,rule_persist,AUPRC,0.490695,0.4906952365592183,2.365592183251053e-07,False
+Table A3,metrics_B_no33601.csv,rule_maxSBP,AUROC,0.786981,0.7869806997656228,-3.00234377248465e-07,False
+Table A3,metrics_B_no33601.csv,rule_maxSBP,AUPRC,0.352121,0.3521209751940157,-2.480598432219594e-08,False
+Table A3,metrics_B_gap0.csv,XGB_full,AUROC,0.9649,0.9649025748046556,2.5748046555973403e-06,False
+Table A3,metrics_B_gap0.csv,XGB_full,AUPRC,0.851881,0.8519385583513647,5.755835136467269e-05,False
+Table A3,metrics_B_gap0.csv,LR,AUROC,0.95233,0.952346046369961,1.6046369960998064e-05,False
+Table A3,metrics_B_gap0.csv,LR,AUPRC,0.80164,0.8016281703584025,-1.1829641597516094e-05,False
+Table A3,metrics_B_gap0.csv,rule_persist,AUROC,0.839968,0.8399675686179001,-4.3138209993021093e-07,False
+Table A3,metrics_B_gap0.csv,rule_persist,AUPRC,0.629716,0.6297156933680064,-3.066319936850803e-07,False
+Table A3,metrics_B_gap0.csv,rule_maxSBP,AUROC,0.809699,0.8096989191637777,-8.083622227150755e-08,False
+Table A3,metrics_B_gap0.csv,rule_maxSBP,AUPRC,0.398004,0.3980041778756765,1.7787567646587732e-07,False
+Table C1,additional/tabular_models.csv,A | XGB_full,AUPRC,0.487459,0.4875584892042643,9.948920426433583e-05,True
+Table C1,additional/tabular_models.csv,A | XGB_full,ΔAUPRC vs XGB_full,0.0,0.0,0.0,False
+Table C1,additional/tabular_models.csv,A | LR,AUPRC,0.463281,0.465877739266981,0.0025967392669810074,True
+Table C1,additional/tabular_models.csv,A | LR,ΔAUPRC vs XGB_full,-0.024179,-0.0216807499372833,0.0024982500627167004,True
+Table C1,additional/tabular_models.csv,A | LR,ΔAUPRC 95% CI,[-0.031; -0.017],[-0.027; -0.016],,True
+Table C1,additional/tabular_models.csv,A | Random Forest,AUPRC,0.483784,0.4836704728116492,-0.00011352718835078157,False
+Table C1,additional/tabular_models.csv,A | Random Forest,ΔAUPRC vs XGB_full,-0.003676,-0.003888016392615,-0.00021201639261500017,False
+Table C1,additional/tabular_models.csv,A | Random Forest,ΔAUPRC 95% CI,[-0.006; -0.001],[-0.006; -0.002],,True
+Table C1,additional/tabular_models.csv,A | HistGradientBoosting,AUPRC,0.461753,0.4615004590463089,-0.00025254095369114937,False
+Table C1,additional/tabular_models.csv,A | HistGradientBoosting,ΔAUPRC vs XGB_full,-0.025706,-0.0260580301579553,-0.0003520301579553013,False
+Table C1,additional/tabular_models.csv,A | HistGradientBoosting,ΔAUPRC 95% CI,[-0.031; -0.022],[-0.030; -0.022],,True
+Table C1,additional/tabular_models.csv,B | XGB_full,AUPRC,0.711516,0.7112837962097817,-0.00023220379021837712,True
+Table C1,additional/tabular_models.csv,B | XGB_full,ΔAUPRC vs XGB_full,0.0,0.0,0.0,False
+Table C1,additional/tabular_models.csv,B | LR,AUPRC,0.674233,0.6742607566487376,2.775664873766459e-05,False
+Table C1,additional/tabular_models.csv,B | LR,ΔAUPRC vs XGB_full,-0.037283,-0.037023039561044,0.00025996043895600007,False
+Table C1,additional/tabular_models.csv,B | LR,ΔAUPRC 95% CI,[-0.041; -0.033],[-0.041; -0.033],,False
+Table C1,additional/tabular_models.csv,B | Random Forest,AUPRC,0.712183,0.7120761469001052,-0.00010685309989477698,False
+Table C1,additional/tabular_models.csv,B | Random Forest,ΔAUPRC vs XGB_full,0.000667,0.0007923506903235,0.00012535069032350006,False
+Table C1,additional/tabular_models.csv,B | Random Forest,ΔAUPRC 95% CI,[-0.001; 0.002],[-0.001; 0.002],,False
+Table C1,additional/tabular_models.csv,B | HistGradientBoosting,AUPRC,0.701477,0.7010458472027482,-0.0004311527972518103,False
+Table C1,additional/tabular_models.csv,B | HistGradientBoosting,ΔAUPRC vs XGB_full,-0.010039,-0.0102379490070334,-0.00019894900703340025,False
+Table C1,additional/tabular_models.csv,B | HistGradientBoosting,ΔAUPRC 95% CI,[-0.012; -0.008],[-0.012; -0.009],,True
+Table C1,additional/tabular_models.csv,OLD | XGB_full,AUPRC,0.534149,0.5338959287175016,-0.00025307128249840716,False
+Table C1,additional/tabular_models.csv,OLD | XGB_full,ΔAUPRC vs XGB_full,0.0,0.0,0.0,False
+Table C1,additional/tabular_models.csv,OLD | LR,AUPRC,0.488452,0.4903331308284092,0.0018811308284091832,True
+Table C1,additional/tabular_models.csv,OLD | LR,ΔAUPRC vs XGB_full,-0.045697,-0.0435627978890924,0.0021342021109076043,True
+Table C1,additional/tabular_models.csv,OLD | LR,ΔAUPRC 95% CI,[-0.052; -0.039],[-0.049; -0.038],,True
+Table C1,additional/tabular_models.csv,OLD | Random Forest,AUPRC,0.527581,0.5274958973176886,-8.510268231132212e-05,True
+Table C1,additional/tabular_models.csv,OLD | Random Forest,ΔAUPRC vs XGB_full,-0.006568,-0.0064000313998129,0.00016796860018709978,True
+Table C1,additional/tabular_models.csv,OLD | Random Forest,ΔAUPRC 95% CI,[-0.009; -0.005],[-0.009; -0.004],,True
+Table C1,additional/tabular_models.csv,OLD | HistGradientBoosting,AUPRC,0.515577,0.5165435808339363,0.0009665808339363036,True
+Table C1,additional/tabular_models.csv,OLD | HistGradientBoosting,ΔAUPRC vs XGB_full,-0.018572,-0.0173523478835653,0.0012196521164347003,True
+Table C1,additional/tabular_models.csv,OLD | HistGradientBoosting,ΔAUPRC 95% CI,[-0.022; -0.015],[-0.021; -0.014],,True
+Table C1,sequence_models.csv,A | GRU,AUPRC,0.43361,0.4336099327133845,-6.728661550159387e-08,False
+Table C1,sequence_models.csv,A | GRU + XGB_full (stacking),AUPRC,0.490516,0.4907316132502989,0.0002156132502988961,False
+Table C1,sequence_models.csv,A | TimeAwareGRU,AUPRC,0.431133,0.43113273211936,-2.678806400036038e-07,False
+Table C1,sequence_models.csv,A | TimeAwareGRU,ΔAUPRC vs GRU,-0.0025 [-0.006; 0.001],-0.0025 [-0.006; 0.001],,False
+Table C1,sequence_models.csv,A | TimeAwareGRU + XGB_full (stacking),AUPRC,0.490554,0.4906947629954166,0.00014076299541659898,False
+Table C1,sequence_models.csv,A | TCN,AUPRC,0.430257,0.4307420477629752,0.00048504776297519925,True
+Table C1,sequence_models.csv,A | TCN,ΔAUPRC vs GRU,-0.0034 [-0.009; 0.002],-0.0029 [-0.008; 0.002],,True
+Table C1,sequence_models.csv,A | TCN + XGB_full (stacking),AUPRC,0.491358,0.4914780631529325,0.00012006315293250358,False
+Table C1,sequence_models.csv,A | Transformer,AUPRC,0.429961,0.4348009572540399,0.004839957254039906,True
+Table C1,sequence_models.csv,A | Transformer,ΔAUPRC vs GRU,-0.0037 [-0.010; 0.002],+0.0011 [-0.005; 0.006],,True
+Table C1,sequence_models.csv,A | Transformer + XGB_full (stacking),AUPRC,0.49106,0.4913912367953125,0.00033123679531249506,False
+Table C1,sequence_models.csv,B | GRU,AUPRC,0.665866,0.6658657387044337,-2.612955662950611e-07,False
+Table C1,sequence_models.csv,B | GRU + XGB_full (stacking),AUPRC,0.71384,0.7134566548806367,-0.00038334511936333193,True
+Table C1,sequence_models.csv,B | TimeAwareGRU,AUPRC,0.663833,0.663833111011155,1.110111550461923e-07,False
+Table C1,sequence_models.csv,B | TimeAwareGRU,ΔAUPRC vs GRU,-0.0020 [-0.004; -0.000],-0.0020 [-0.004; -0.000],,False
+Table C1,sequence_models.csv,B | TimeAwareGRU + XGB_full (stacking),AUPRC,0.713665,0.713312808112583,-0.00035219188741697494,True
+Table C1,sequence_models.csv,B | TCN,AUPRC,0.665265,0.66535370319421,8.870319421006023e-05,False
+Table C1,sequence_models.csv,B | TCN,ΔAUPRC vs GRU,-0.0006 [-0.003; 0.001],-0.0005 [-0.003; 0.001],,True
+Table C1,sequence_models.csv,B | TCN + XGB_full (stacking),AUPRC,0.713558,0.7131923051596311,-0.0003656948403689686,True
+Table C1,sequence_models.csv,B | Transformer,AUPRC,0.666778,0.6665833042334113,-0.0001946957665887039,False
+Table C1,sequence_models.csv,B | Transformer,ΔAUPRC vs GRU,+0.0009 [-0.001; 0.003],+0.0007 [-0.002; 0.003],,True
+Table C1,sequence_models.csv,B | Transformer + XGB_full (stacking),AUPRC,0.713728,0.7133503028879961,-0.0003776971120039718,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,A | ClusterBP v2 (GRU + XGB_full stacking),TP,8062.0,8036,-26.0,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,A | ClusterBP v2 (GRU + XGB_full stacking),FP,8815.0,8772,-43.0,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,A | ClusterBP v2 (GRU + XGB_full stacking),FN,7862.0,7888,26.0,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,A | ClusterBP v2 (GRU + XGB_full stacking),TN,395616.0,395659,43.0,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,A | ClusterBP v2 (GRU + XGB_full stacking),sensitivity,0.50628,0.504647073599598,-0.0016329264004019128,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,A | ClusterBP v2 (GRU + XGB_full stacking),specificity,0.978204,0.9783102680061616,0.00010626800616164722,False
+"Table F1, Section 5.5",additional/confusion_matrices.csv,A | ClusterBP v2 (GRU + XGB_full stacking),PPV,0.477692,0.4781056639695383,0.00041366396953829154,False
+"Table F1, Section 5.5",additional/confusion_matrices.csv,A | ClusterBP v2 (GRU + XGB_full stacking),NPV,0.980514,0.9804533300953792,-6.066990462083588e-05,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,"A | ClusterBP v2, per-cluster fusion",TP,8127.0,8056,-71.0,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,"A | ClusterBP v2, per-cluster fusion",FP,9110.0,9112,2.0,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,"A | ClusterBP v2, per-cluster fusion",FN,7797.0,7868,71.0,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,"A | ClusterBP v2, per-cluster fusion",TN,395321.0,395319,-2.0,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,"A | ClusterBP v2, per-cluster fusion",sensitivity,0.510362,0.5059030394373273,-0.004458960562672698,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,"A | ClusterBP v2, per-cluster fusion",specificity,0.977475,0.9774695807195788,-5.419280421192774e-06,False
+"Table F1, Section 5.5",additional/confusion_matrices.csv,"A | ClusterBP v2, per-cluster fusion",PPV,0.471486,0.4692451071761416,-0.0022408928238584203,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,"A | ClusterBP v2, per-cluster fusion",NPV,0.980658,0.9804854819227804,-0.00017251807721962997,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,A | XGB_full,TP,7933.0,7798,-135.0,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,A | XGB_full,FP,8715.0,8425,-290.0,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,A | XGB_full,FN,7991.0,8126,135.0,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,A | XGB_full,TN,395716.0,396006,290.0,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,A | XGB_full,sensitivity,0.498179,0.4897010801306204,-0.008477919869379569,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,A | XGB_full,specificity,0.978451,0.9791682635604096,0.0007172635604096866,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,A | XGB_full,PPV,0.476514,0.4806755840473402,0.004161584047340183,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,A | XGB_full,NPV,0.980206,0.9798927083230232,-0.00031329167697680127,False
+"Table F1, Section 5.5",additional/confusion_matrices.csv,A | ClusterBP v1,TP,7408.0,7380,-28.0,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,A | ClusterBP v1,FP,9162.0,9057,-105.0,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,A | ClusterBP v1,FN,8516.0,8544,28.0,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,A | ClusterBP v1,TN,395269.0,395374,105.0,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,A | ClusterBP v1,sensitivity,0.46521,0.4634513941220798,-0.0017586058779202052,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,A | ClusterBP v1,specificity,0.977346,0.977605574251232,0.0002595742512319088,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,A | ClusterBP v1,PPV,0.447073,0.448987041430918,0.001914041430918001,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,A | ClusterBP v1,NPV,0.97891,0.9788471917567428,-6.280824325710643e-05,False
+"Table F1, Section 5.5",additional/confusion_matrices.csv,A | rule: max SBP,TP,7929.0,7929,0.0,False
+"Table F1, Section 5.5",additional/confusion_matrices.csv,A | rule: max SBP,FP,17322.0,17322,0.0,False
+"Table F1, Section 5.5",additional/confusion_matrices.csv,A | rule: max SBP,FN,7995.0,7995,0.0,False
+"Table F1, Section 5.5",additional/confusion_matrices.csv,A | rule: max SBP,TN,387109.0,387109,0.0,False
+"Table F1, Section 5.5",additional/confusion_matrices.csv,A | rule: max SBP,sensitivity,0.497928,0.4979276563677468,-3.4363225320799273e-07,False
+"Table F1, Section 5.5",additional/confusion_matrices.csv,A | rule: max SBP,specificity,0.957169,0.9571694553582688,4.553582687583102e-07,False
+"Table F1, Section 5.5",additional/confusion_matrices.csv,A | rule: max SBP,PPV,0.314007,0.3140073660449091,3.6604490910585596e-07,False
+"Table F1, Section 5.5",additional/confusion_matrices.csv,A | rule: max SBP,NPV,0.979765,0.9797648214141088,-1.785858911862448e-07,False
+"Table F1, Section 5.5",additional/confusion_matrices.csv,B | ClusterBP v2 (GRU + XGB_full stacking),TP,34057.0,33574,-483.0,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,B | ClusterBP v2 (GRU + XGB_full stacking),FP,19005.0,18160,-845.0,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,B | ClusterBP v2 (GRU + XGB_full stacking),FN,17199.0,17682,483.0,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,B | ClusterBP v2 (GRU + XGB_full stacking),TN,350094.0,350939,845.0,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,B | ClusterBP v2 (GRU + XGB_full stacking),sensitivity,0.664449,0.6550257530825659,-0.009423246917434014,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,B | ClusterBP v2 (GRU + XGB_full stacking),specificity,0.94851,0.9507991080983692,0.0022891080983692413,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,B | ClusterBP v2 (GRU + XGB_full stacking),PPV,0.641834,0.6489735957010864,0.007139595701086354,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,B | ClusterBP v2 (GRU + XGB_full stacking),NPV,0.953174,0.9520320329010012,-0.0011419670989987196,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,"B | ClusterBP v2, per-cluster fusion",TP,33892.0,33552,-340.0,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,"B | ClusterBP v2, per-cluster fusion",FP,18850.0,18069,-781.0,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,"B | ClusterBP v2, per-cluster fusion",FN,17364.0,17704,340.0,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,"B | ClusterBP v2, per-cluster fusion",TN,350249.0,351030,781.0,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,"B | ClusterBP v2, per-cluster fusion",sensitivity,0.66123,0.6545965350398002,-0.006633464960199786,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,"B | ClusterBP v2, per-cluster fusion",specificity,0.94893,0.9510456544179204,0.0021156544179203873,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,"B | ClusterBP v2, per-cluster fusion",PPV,0.6426,0.649968036264311,0.00736803626431104,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,"B | ClusterBP v2, per-cluster fusion",NPV,0.952766,0.9519870692694464,-0.0007789307305535731,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,B | XGB_full,TP,33711.0,33971,260.0,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,B | XGB_full,FP,18501.0,18944,443.0,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,B | XGB_full,FN,17545.0,17285,-260.0,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,B | XGB_full,TN,350598.0,350155,-443.0,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,B | XGB_full,sensitivity,0.657699,0.6627711877633838,0.005072187763383806,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,B | XGB_full,specificity,0.949875,0.9486750167299288,-0.0011999832700712032,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,B | XGB_full,PPV,0.645656,0.6419918737598035,-0.003664126240196519,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,B | XGB_full,NPV,0.952342,0.9529583061180056,0.0006163061180055607,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,B | ClusterBP v1,TP,32162.0,32032,-130.0,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,B | ClusterBP v1,FP,19427.0,19161,-266.0,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,B | ClusterBP v1,FN,19094.0,19224,130.0,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,B | ClusterBP v1,TN,349672.0,349938,266.0,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,B | ClusterBP v1,sensitivity,0.627478,0.6249414702668956,-0.0025365297331043646,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,B | ClusterBP v1,specificity,0.947366,0.9480870985833068,0.0007210985833067118,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,B | ClusterBP v1,PPV,0.623427,0.6257105463637607,0.0022835463637607134,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,B | ClusterBP v1,NPV,0.948222,0.9479253010873276,-0.00029669891267236626,False
+"Table F1, Section 5.5",additional/confusion_matrices.csv,B | rule: max SBP,TP,23162.0,23162,0.0,False
+"Table F1, Section 5.5",additional/confusion_matrices.csv,B | rule: max SBP,FP,38423.0,38423,0.0,False
+"Table F1, Section 5.5",additional/confusion_matrices.csv,B | rule: max SBP,FN,28094.0,28094,0.0,False
+"Table F1, Section 5.5",additional/confusion_matrices.csv,B | rule: max SBP,TN,330676.0,330676,0.0,False
+"Table F1, Section 5.5",additional/confusion_matrices.csv,B | rule: max SBP,sensitivity,0.451889,0.4518885593881692,-4.4061183079868727e-07,False
+"Table F1, Section 5.5",additional/confusion_matrices.csv,B | rule: max SBP,specificity,0.895901,0.8959005578449143,-4.4215508565592643e-07,False
+"Table F1, Section 5.5",additional/confusion_matrices.csv,B | rule: max SBP,PPV,0.376098,0.3760980758301534,7.583015343426425e-08,False
+"Table F1, Section 5.5",additional/confusion_matrices.csv,B | rule: max SBP,NPV,0.921694,0.9216935641218608,-4.3587813924883534e-07,False
+"Table F1, Section 5.5",additional/confusion_matrices.csv,OLD | ClusterBP v2 (GRU + XGB_full stacking),TP,8833.0,8935,102.0,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,OLD | ClusterBP v2 (GRU + XGB_full stacking),FP,8351.0,8665,314.0,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,OLD | ClusterBP v2 (GRU + XGB_full stacking),FN,8144.0,8042,-102.0,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,OLD | ClusterBP v2 (GRU + XGB_full stacking),TN,395027.0,394713,-314.0,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,OLD | ClusterBP v2 (GRU + XGB_full stacking),sensitivity,0.520292,0.5263002886257878,0.006008288625787839,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,OLD | ClusterBP v2 (GRU + XGB_full stacking),specificity,0.979297,0.9785189078234312,-0.0007780921765687676,False
+"Table F1, Section 5.5",additional/confusion_matrices.csv,OLD | ClusterBP v2 (GRU + XGB_full stacking),PPV,0.514025,0.5076704545454546,-0.0063545454545453905,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,OLD | ClusterBP v2 (GRU + XGB_full stacking),NPV,0.9798,0.9800325259773311,0.00023252597733114388,False
+"Table F1, Section 5.5",additional/confusion_matrices.csv,"OLD | ClusterBP v2, per-cluster fusion",TP,8500.0,8779,279.0,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,"OLD | ClusterBP v2, per-cluster fusion",FP,7589.0,8294,705.0,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,"OLD | ClusterBP v2, per-cluster fusion",FN,8477.0,8198,-279.0,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,"OLD | ClusterBP v2, per-cluster fusion",TN,395789.0,395084,-705.0,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,"OLD | ClusterBP v2, per-cluster fusion",sensitivity,0.500677,0.5171113859928138,0.01643438599281377,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,"OLD | ClusterBP v2, per-cluster fusion",specificity,0.981186,0.979438640679462,-0.0017473593205380444,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,"OLD | ClusterBP v2, per-cluster fusion",PPV,0.528311,0.514203713465706,-0.014107286534293939,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,"OLD | ClusterBP v2, per-cluster fusion",NPV,0.979031,0.979671792938936,0.0006407929389360412,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,OLD | XGB_full,TP,8866.0,9070,204.0,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,OLD | XGB_full,FP,8674.0,9196,522.0,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,OLD | XGB_full,FN,8111.0,7907,-204.0,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,OLD | XGB_full,TN,394704.0,394182,-522.0,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,OLD | XGB_full,sensitivity,0.522236,0.5342522235966307,0.012016223596630682,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,OLD | XGB_full,specificity,0.978497,0.9772025246790852,-0.0012944753209147564,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,OLD | XGB_full,PPV,0.505473,0.4965509690134676,-0.008922030986532326,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,OLD | XGB_full,NPV,0.979864,0.9803351994210237,0.0004711994210236936,False
+"Table F1, Section 5.5",additional/confusion_matrices.csv,OLD | ClusterBP v1,TP,8039.0,8149,110.0,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,OLD | ClusterBP v1,FP,8596.0,8742,146.0,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,OLD | ClusterBP v1,FN,8938.0,8828,-110.0,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,OLD | ClusterBP v1,TN,394782.0,394636,-146.0,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,OLD | ClusterBP v1,sensitivity,0.473523,0.4800023561288802,0.006479356128880176,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,OLD | ClusterBP v1,specificity,0.97869,0.9783280198721794,-0.0003619801278205159,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,OLD | ClusterBP v1,PPV,0.483258,0.482446273163223,-0.0008117268367769936,True
+"Table F1, Section 5.5",additional/confusion_matrices.csv,OLD | ClusterBP v1,NPV,0.977861,0.9781194852576686,0.00025848525766858366,False
+"Table F1, Section 5.5",additional/confusion_matrices.csv,OLD | rule: max SBP,TP,8492.0,8492,0.0,False
+"Table F1, Section 5.5",additional/confusion_matrices.csv,OLD | rule: max SBP,FP,16759.0,16759,0.0,False
+"Table F1, Section 5.5",additional/confusion_matrices.csv,OLD | rule: max SBP,FN,8485.0,8485,0.0,False
+"Table F1, Section 5.5",additional/confusion_matrices.csv,OLD | rule: max SBP,TN,386619.0,386619,0.0,False
+"Table F1, Section 5.5",additional/confusion_matrices.csv,OLD | rule: max SBP,sensitivity,0.500206,0.5002061612770219,1.6127702184842718e-07,False
+"Table F1, Section 5.5",additional/confusion_matrices.csv,OLD | rule: max SBP,specificity,0.958453,0.9584533613632872,3.613632871823924e-07,False
+"Table F1, Section 5.5",additional/confusion_matrices.csv,OLD | rule: max SBP,PPV,0.336304,0.336303512732169,-4.872678309730816e-07,False
+"Table F1, Section 5.5",additional/confusion_matrices.csv,OLD | rule: max SBP,NPV,0.978525,0.9785246416133474,-3.5838665257692526e-07,False
+"Appendix F, calibration",additional/calibration.csv,A | ClusterBP v2 (GRU + XGB_full stacking),ECE,0.0007,0.0007450737397699,4.5073739769900035e-05,False
+"Appendix F, calibration",additional/calibration.csv,A | ClusterBP v2 (GRU + XGB_full stacking),calibration slope,0.973871,0.9739106944617456,3.9694461745565235e-05,False
+"Appendix F, calibration",additional/calibration.csv,A | ClusterBP v2 (GRU + XGB_full stacking),calibration intercept,-0.033133,-0.032776876359405,0.0003561236405950005,False
+"Appendix F, calibration",additional/calibration.csv,A | XGB_full,ECE,0.000705,0.0007204432774454,1.5443277445399955e-05,False
+"Appendix F, calibration",additional/calibration.csv,A | XGB_full,calibration slope,1.004763,1.007149252295286,0.0023862522952859955,True
+"Appendix F, calibration",additional/calibration.csv,A | XGB_full,calibration intercept,0.031039,0.0322404453129806,0.0012014453129805987,True
+"Appendix F, calibration",additional/calibration.csv,A | GRU,ECE,0.001534,0.0015343312263238,3.312263238000948e-07,False
+"Appendix F, calibration",additional/calibration.csv,A | GRU,calibration slope,0.961506,0.9615057836025188,-2.1639748115642732e-07,False
+"Appendix F, calibration",additional/calibration.csv,A | GRU,calibration intercept,-0.035067,-0.035067002743264,-2.7432639979063644e-09,False
+"Appendix F, calibration",additional/calibration.csv,A | ClusterBP v1,ECE,0.004154,0.0032086302343265,-0.0009453697656734996,True
+"Appendix F, calibration",additional/calibration.csv,A | ClusterBP v1,calibration slope,1.11344,1.087744245926012,-0.025695754073987942,True
+"Appendix F, calibration",additional/calibration.csv,A | ClusterBP v1,calibration intercept,0.285106,0.2245740064664236,-0.06053199353357644,True
+"Appendix F, calibration",additional/calibration.csv,B | ClusterBP v2 (GRU + XGB_full stacking),ECE,0.002122,0.0022211301935841,9.913019358409993e-05,False
+"Appendix F, calibration",additional/calibration.csv,B | ClusterBP v2 (GRU + XGB_full stacking),calibration slope,0.994546,0.994767055250421,0.00022105525042093177,False
+"Appendix F, calibration",additional/calibration.csv,B | ClusterBP v2 (GRU + XGB_full stacking),calibration intercept,-0.015228,-0.0139524420509674,0.0012755579490326008,True
+"Appendix F, calibration",additional/calibration.csv,B | XGB_full,ECE,0.001275,0.0014390702856939,0.00016407028569389985,False
+"Appendix F, calibration",additional/calibration.csv,B | XGB_full,calibration slope,1.004747,1.0060812869192546,0.0013342869192545237,True
+"Appendix F, calibration",additional/calibration.csv,B | XGB_full,calibration intercept,0.011251,0.0116641873998133,0.0004131873998132994,True
+"Appendix F, calibration",additional/calibration.csv,B | GRU,ECE,0.001474,0.0014737721083087,-2.2789169130000425e-07,False
+"Appendix F, calibration",additional/calibration.csv,B | GRU,calibration slope,1.00632,1.0063198145710237,-1.8542897639584055e-07,False
+"Appendix F, calibration",additional/calibration.csv,B | GRU,calibration intercept,0.027073,0.0270727150129955,-2.8498700449866576e-07,False
+"Appendix F, calibration",additional/calibration.csv,B | ClusterBP v1,ECE,0.013976,0.0147624669249016,0.0007864669249015993,True
+"Appendix F, calibration",additional/calibration.csv,B | ClusterBP v1,calibration slope,1.195267,1.2027993568606936,0.007532356860693534,True
+"Appendix F, calibration",additional/calibration.csv,B | ClusterBP v1,calibration intercept,0.251085,0.2594590881409477,0.0083740881409477,True
+"Section 5.5, burden",additional/alert_burden.csv,A | ClusterBP v2 (GRU + XGB_full stacking) | validation threshold,alerts per patient-week,0.093682,0.0932989179780582,-0.0003830820219418024,True
+"Section 5.5, burden",additional/alert_burden.csv,A | ClusterBP v2 (GRU + XGB_full stacking) | sensitivity 50%,alerts per patient-week,0.091689,0.0920610753609052,0.0003720753609051941,False
+"Section 5.5, burden",additional/alert_burden.csv,A | ClusterBP v2 (GRU + XGB_full stacking) | sensitivity 70%,alerts per patient-week,0.189412,0.1896230567020732,0.00021105670207319238,True
+"Section 5.5, burden",additional/alert_burden.csv,A | ClusterBP v2 (GRU + XGB_full stacking) | sensitivity 80%,alerts per patient-week,0.295828,0.297554051535805,0.0017260515358050177,True
+"Section 5.5, burden",additional/alert_burden.csv,A | XGB_full | validation threshold,alerts per patient-week,0.092411,0.0900516626819394,-0.0023593373180605948,True
+"Section 5.5, burden",additional/alert_burden.csv,A | XGB_full | sensitivity 50%,alerts per patient-week,0.092749,0.0934265878444013,0.0006775878444013061,False
+"Section 5.5, burden",additional/alert_burden.csv,A | XGB_full | sensitivity 70%,alerts per patient-week,0.1905,0.1912217054632393,0.0007217054632392972,False
+"Section 5.5, burden",additional/alert_burden.csv,A | XGB_full | sensitivity 80%,alerts per patient-week,0.297537,0.2982146043225369,0.0006776043225368844,False
+"Section 5.5, burden",additional/alert_burden.csv,A | GRU | validation threshold,alerts per patient-week,0.091178,0.0911784880240114,4.880240114107925e-07,False
+"Section 5.5, burden",additional/alert_burden.csv,A | GRU | sensitivity 50%,alerts per patient-week,0.107587,0.1075868412809807,-1.587190193025334e-07,False
+"Section 5.5, burden",additional/alert_burden.csv,A | GRU | sensitivity 70%,alerts per patient-week,0.234496,0.2344962392898066,2.392898065806115e-07,False
+"Section 5.5, burden",additional/alert_burden.csv,A | GRU | sensitivity 80%,alerts per patient-week,0.373307,0.3733066891873138,-3.1081268619947977e-07,False
+"Section 5.5, burden",additional/alert_burden.csv,A | ClusterBP v1 | validation threshold,alerts per patient-week,0.091978,0.091239547525306,-0.0007384524746940069,True
+"Section 5.5, burden",additional/alert_burden.csv,A | ClusterBP v1 | sensitivity 50%,alerts per patient-week,0.103823,0.1042396704372891,0.0004166704372891017,False
+"Section 5.5, burden",additional/alert_burden.csv,A | ClusterBP v1 | sensitivity 70%,alerts per patient-week,0.224194,0.2237109110156891,-0.0004830889843109032,False
+"Section 5.5, burden",additional/alert_burden.csv,A | ClusterBP v1 | sensitivity 80%,alerts per patient-week,0.348106,0.3457466506484598,-0.002359349351540252,True
+"Section 5.5, burden",additional/alert_burden.csv,A | rule: max SBP | validation threshold,alerts per patient-week,0.140165,0.1401648606534952,-1.393465048071807e-07,False
+"Section 5.5, burden",additional/alert_burden.csv,A | rule: max SBP | sensitivity 50%,alerts per patient-week,0.147548,0.1475475094463806,-4.905536194199644e-07,False
+"Section 5.5, burden",additional/alert_burden.csv,A | rule: max SBP | sensitivity 70%,alerts per patient-week,0.281556,0.2815564621966354,4.62196635409029e-07,False
+"Section 5.5, burden",additional/alert_burden.csv,A | rule: max SBP | sensitivity 80%,alerts per patient-week,0.438341,0.4383406089297538,-3.9107024618623143e-07,False
+"Section 5.5, burden",additional/alert_burden.csv,B | ClusterBP v2 (GRU + XGB_full stacking) | validation threshold,alerts per patient-week,0.29454,0.2871683854519791,-0.007371614548020933,True
+"Section 5.5, burden",additional/alert_burden.csv,B | ClusterBP v2 (GRU + XGB_full stacking) | sensitivity 50%,alerts per patient-week,0.18667,0.1865589799098381,-0.00011102009016189518,False
+"Section 5.5, burden",additional/alert_burden.csv,B | ClusterBP v2 (GRU + XGB_full stacking) | sensitivity 70%,alerts per patient-week,0.324742,0.3245090459254677,-0.00023295407453227668,False
+"Section 5.5, burden",additional/alert_burden.csv,B | ClusterBP v2 (GRU + XGB_full stacking) | sensitivity 80%,alerts per patient-week,0.438391,0.4378243786006272,-0.000566621399372802,False
+"Section 5.5, burden",additional/alert_burden.csv,B | XGB_full | validation threshold,alerts per patient-week,0.289822,0.2937239555455111,0.0039019555455110932,True
+"Section 5.5, burden",additional/alert_burden.csv,B | XGB_full | sensitivity 50%,alerts per patient-week,0.187247,0.1871029645577349,-0.00014403544226510023,False
+"Section 5.5, burden",additional/alert_burden.csv,B | XGB_full | sensitivity 70%,alerts per patient-week,0.326635,0.326462949966893,-0.0001720500331069963,True
+"Section 5.5, burden",additional/alert_burden.csv,B | XGB_full | sensitivity 80%,alerts per patient-week,0.439956,0.4411548968530567,0.0011988968530566857,True
+"Section 5.5, burden",additional/alert_burden.csv,B | GRU | validation threshold,alerts per patient-week,0.291109,0.291109498717354,4.987173539694467e-07,False
+"Section 5.5, burden",additional/alert_burden.csv,B | GRU | sensitivity 50%,alerts per patient-week,0.200597,0.2005971143438284,1.1434382840569413e-07,False
+"Section 5.5, burden",additional/alert_burden.csv,B | GRU | sensitivity 70%,alerts per patient-week,0.356932,0.3569316411128689,-3.5888713112441906e-07,False
+"Section 5.5, burden",additional/alert_burden.csv,B | GRU | sensitivity 80%,alerts per patient-week,0.488637,0.4886369854051932,-1.4594806807544103e-08,False
+"Section 5.5, burden",additional/alert_burden.csv,B | ClusterBP v1 | validation threshold,alerts per patient-week,0.286364,0.2841653681610385,-0.002198631838961518,True
+"Section 5.5, burden",additional/alert_burden.csv,B | ClusterBP v1 | sensitivity 50%,alerts per patient-week,0.200758,0.2010800394904307,0.00032203949043072,False
+"Section 5.5, burden",additional/alert_burden.csv,B | ClusterBP v1 | sensitivity 70%,alerts per patient-week,0.35495,0.3548944741151328,-5.552588486718024e-05,False
+"Section 5.5, burden",additional/alert_burden.csv,B | ClusterBP v1 | sensitivity 80%,alerts per patient-week,0.486389,0.4872492694666809,0.0008602694666808852,True
+"Section 5.5, burden",additional/alert_burden.csv,B | rule: max SBP | validation threshold,alerts per patient-week,0.34185,0.3418499442931173,-5.570688266232082e-08,False
+"Section 5.5, burden",additional/alert_burden.csv,B | rule: max SBP | sensitivity 50%,alerts per patient-week,0.418185,0.4181854226388013,4.226388013450766e-07,False
+"Section 5.5, burden",additional/alert_burden.csv,B | rule: max SBP | sensitivity 70%,alerts per patient-week,0.750027,0.7500271595833681,1.5958336807564422e-07,False
+"Section 5.5, burden",additional/alert_burden.csv,B | rule: max SBP | sensitivity 80%,alerts per patient-week,1.104511,1.1045108697807011,-1.3021929889944772e-07,False
+"Section 5.5, episodes",additional/episode_level.csv,A | ClusterBP v2 (GRU + XGB_full stacking) | all episodes,share detected,0.665242,0.6604853164207914,-0.004756683579208554,True
+"Section 5.5, episodes",additional/episode_level.csv,A | ClusterBP v2 (GRU + XGB_full stacking) | all episodes,"lead time, days: median",6.139508,6.142893518517667,0.0033855185176667746,True
+"Section 5.5, episodes",additional/episode_level.csv,A | ClusterBP v2 (GRU + XGB_full stacking) | patient's first episode,share detected,0.030251,0.0285220397579948,-0.0017289602420051987,True
+"Section 5.5, episodes",additional/episode_level.csv,A | ClusterBP v2 (GRU + XGB_full stacking) | patient's first episode,"lead time, days: median",4.19235,4.366550925926276,0.174200925926276,True
+"Section 5.5, episodes",additional/episode_level.csv,A | XGB_full | all episodes,share detected,0.653798,0.6426306355990624,-0.011167364400937574,True
+"Section 5.5, episodes",additional/episode_level.csv,A | XGB_full | all episodes,"lead time, days: median",6.142789,6.147557870370292,0.0047688703702926105,True
+"Section 5.5, episodes",additional/episode_level.csv,A | XGB_full | patient's first episode,share detected,0.014693,0.0155574762316335,0.0008644762316335,True
+"Section 5.5, episodes",additional/episode_level.csv,A | XGB_full | patient's first episode,"lead time, days: median",4.238576,4.252268518519486,0.01369251851948583,True
+"Section 5.5, episodes",additional/episode_level.csv,A | GRU | all episodes,share detected,0.645181,0.6451813042878809,3.0428788089231773e-07,False
+"Section 5.5, episodes",additional/episode_level.csv,A | GRU | all episodes,"lead time, days: median",6.075648,6.075648148147593,1.481475928599707e-07,False
+"Section 5.5, episodes",additional/episode_level.csv,A | GRU | patient's first episode,share detected,0.126188,0.1261884183232497,4.18323249706809e-07,False
+"Section 5.5, episodes",additional/episode_level.csv,A | GRU | patient's first episode,"lead time, days: median",4.212286,4.212285879630144,-1.2036985541641343e-07,False
+"Section 5.5, episodes",additional/episode_level.csv,A | ClusterBP v1 | all episodes,share detected,0.641597,0.6393905969943472,-0.0022064030056527795,True
+"Section 5.5, episodes",additional/episode_level.csv,A | ClusterBP v1 | all episodes,"lead time, days: median",6.107639,6.105937500000437,-0.0017014999995632607,True
+"Section 5.5, episodes",additional/episode_level.csv,A | ClusterBP v1 | patient's first episode,share detected,0.098531,0.0959377700950734,-0.0025932299049265944,True
+"Section 5.5, episodes",additional/episode_level.csv,A | ClusterBP v1 | patient's first episode,"lead time, days: median",4.465353,4.3373842592591245,-0.12796874074087583,True
+"Section 5.5, episodes",additional/episode_level.csv,A | rule: max SBP | all episodes,share detected,0.632566,0.6325658348269682,-1.6517303180751952e-07,False
+"Section 5.5, episodes",additional/episode_level.csv,A | rule: max SBP | all episodes,"lead time, days: median",6.164219,6.1642187500001455,-2.4999985459572827e-07,False
+"Section 5.5, episodes",additional/episode_level.csv,A | rule: max SBP | patient's first episode,share detected,0.08643,0.0864304235090751,4.235090750870363e-07,False
+"Section 5.5, episodes",additional/episode_level.csv,A | rule: max SBP | patient's first episode,"lead time, days: median",6.021343,6.021342592592191,-4.074078088223132e-07,False
+"Section 5.5, episodes",additional/episode_level.csv,B | ClusterBP v2 (GRU + XGB_full stacking) | all episodes,share detected,0.802253,0.7942712490592716,-0.007981750940728394,True
+"Section 5.5, episodes",additional/episode_level.csv,B | ClusterBP v2 (GRU + XGB_full stacking) | all episodes,"lead time, days: median",12.795237,12.795057870371238,-0.00017912962876209804,False
+"Section 5.5, episodes",additional/episode_level.csv,B | ClusterBP v2 (GRU + XGB_full stacking) | patient's first episode,share detected,0.048131,0.0436013590033975,-0.004529640996602503,True
+"Section 5.5, episodes",additional/episode_level.csv,B | ClusterBP v2 (GRU + XGB_full stacking) | patient's first episode,"lead time, days: median",11.004051,11.004050925927004,-7.407299662531841e-08,False
+"Section 5.5, episodes",additional/episode_level.csv,B | XGB_full | all episodes,share detected,0.793724,0.7981823986864011,0.004458398686401077,True
+"Section 5.5, episodes",additional/episode_level.csv,B | XGB_full | all episodes,"lead time, days: median",12.795729,12.795706018518104,-2.298148189616711e-05,False
+"Section 5.5, episodes",additional/episode_level.csv,B | XGB_full | patient's first episode,share detected,0.031144,0.0339750849377123,0.0028310849377122978,True
+"Section 5.5, episodes",additional/episode_level.csv,B | XGB_full | patient's first episode,"lead time, days: median",11.009711,10.931666666667295,-0.07804433333270389,True
+"Section 5.5, episodes",additional/episode_level.csv,B | GRU | all episodes,share detected,0.793199,0.7931993888116035,3.888116034689304e-07,False
+"Section 5.5, episodes",additional/episode_level.csv,B | GRU | all episodes,"lead time, days: median",12.74717,12.747170138887668,1.3888766758896054e-07,False
+"Section 5.5, episodes",additional/episode_level.csv,B | GRU | patient's first episode,share detected,0.145527,0.1455266138165345,-3.861834654839136e-07,False
+"Section 5.5, episodes",additional/episode_level.csv,B | GRU | patient's first episode,"lead time, days: median",11.729433,11.729432870371966,-1.2962803452865046e-07,False
+"Section 5.5, episodes",additional/episode_level.csv,B | ClusterBP v1 | all episodes,share detected,0.788273,0.7858560058382175,-0.0024169941617825375,True
+"Section 5.5, episodes",additional/episode_level.csv,B | ClusterBP v1 | all episodes,"lead time, days: median",12.750677,12.75111689814912,0.0004398981491195997,False
+"Section 5.5, episodes",additional/episode_level.csv,B | ClusterBP v1 | patient's first episode,share detected,0.117214,0.1160815402038505,-0.0011324597961494959,True
+"Section 5.5, episodes",additional/episode_level.csv,B | ClusterBP v1 | patient's first episode,"lead time, days: median",11.022245,11.00971064814803,-0.012534351851970271,True
+"Section 5.5, episodes",additional/episode_level.csv,B | rule: max SBP | all episodes,share detected,0.517423,0.5174234304089033,4.3040890329582027e-07,False
+"Section 5.5, episodes",additional/episode_level.csv,B | rule: max SBP | all episodes,"lead time, days: median",12.775069,12.775069444443943,4.4444394298182033e-07,False
+"Section 5.5, episodes",additional/episode_level.csv,B | rule: max SBP | patient's first episode,share detected,0.206682,0.2066817667044167,-2.3329558329621136e-07,False
+"Section 5.5, episodes",additional/episode_level.csv,B | rule: max SBP | patient's first episode,"lead time, days: median",11.952292,11.952291666668316,-3.333316840326006e-07,False
+"Section 5.5, first alerts",additional/first_episodes.csv,A | ClusterBP v2 (GRU + XGB_full stacking),sensitivity: no prior events,0.016411,0.0164109882268997,-1.1773100300205286e-08,False
+"Section 5.5, first alerts",additional/first_episodes.csv,A | ClusterBP v2 (GRU + XGB_full stacking),sensitivity: repeated,0.610929,0.6089474887584788,-0.001981511241521239,True
+"Section 5.5, first alerts",additional/first_episodes.csv,A | XGB_full,sensitivity: no prior events,0.007492,0.0092757759543346,0.0017837759543345988,True
+"Section 5.5, first alerts",additional/first_episodes.csv,A | XGB_full,sensitivity: repeated,0.603003,0.5923329014556817,-0.010670098544318218,True
+"Section 5.5, first alerts",additional/first_episodes.csv,A | GRU,sensitivity: no prior events,0.080628,0.0806278986799857,-1.0132001430906978e-07,False
+"Section 5.5, first alerts",additional/first_episodes.csv,A | GRU,sensitivity: repeated,0.538069,0.5380687447603079,-2.552396921595701e-07,False
+"Section 5.5, first alerts",additional/first_episodes.csv,A | ClusterBP v1,sensitivity: no prior events,0.063147,0.0635033892258294,0.00035638922582940935,True
+"Section 5.5, first alerts",additional/first_episodes.csv,A | ClusterBP v1,sensitivity: repeated,0.551101,0.5488910906180932,-0.002209909381906794,True
+"Section 5.5, first alerts",additional/first_episodes.csv,A | rule: max SBP,sensitivity: no prior events,0.070995,0.0709953621120228,3.6211202279756716e-07,False
+"Section 5.5, first alerts",additional/first_episodes.csv,A | rule: max SBP,sensitivity: repeated,0.589132,0.5891319259202805,-7.407971946982173e-08,False
+"Section 5.5, first alerts",additional/first_episodes.csv,B | ClusterBP v2 (GRU + XGB_full stacking),sensitivity: no prior events,0.053127,0.0485074626865671,-0.004619537313432898,True
+"Section 5.5, first alerts",additional/first_episodes.csv,B | ClusterBP v2 (GRU + XGB_full stacking),sensitivity: repeated,0.739853,0.7298369422284562,-0.010016057771543796,True
+"Section 5.5, first alerts",additional/first_episodes.csv,B | XGB_full,sensitivity: no prior events,0.036425,0.0392679459843638,0.0028429459843637983,True
+"Section 5.5, first alerts",additional/first_episodes.csv,B | XGB_full,sensitivity: repeated,0.73433,0.7396773910756553,0.0053473910756552945,True
+"Section 5.5, first alerts",additional/first_episodes.csv,B | GRU,sensitivity: no prior events,0.148721,0.1487206823027718,-3.176972281915269e-07,False
+"Section 5.5, first alerts",additional/first_episodes.csv,B | GRU,sensitivity: repeated,0.689379,0.6893793284825107,3.2848251074746315e-07,False
+"Section 5.5, first alerts",additional/first_episodes.csv,B | ClusterBP v1,sensitivity: no prior events,0.125444,0.1242004264392324,-0.0012435735607675968,True
+"Section 5.5, first alerts",additional/first_episodes.csv,B | ClusterBP v1,sensitivity: repeated,0.689401,0.6867055316910669,-0.002695468308933191,True
+"Section 5.5, first alerts",additional/first_episodes.csv,B | rule: max SBP,sensitivity: no prior events,0.202736,0.2027363184079602,3.1840796019255713e-07,False
+"Section 5.5, first alerts",additional/first_episodes.csv,B | rule: max SBP,sensitivity: repeated,0.48262,0.4826203208556149,3.2085561491035364e-07,False
+Appendix G,first_events/first_events_metrics.csv,A | no A events | XGB_full (trained on all windows),AUPRC,0.075945,0.0769521320383899,0.0010071320383898963,True
+Appendix G,first_events/first_events_metrics.csv,A | no A events | XGB_full (trained on all windows),AUPRC 95% CI,[0.067; 0.087],[0.068; 0.088],,True
+Appendix G,first_events/first_events_metrics.csv,A | no A events | XGB_full (trained on all windows),sensitivity at 95% specificity,0.409561,0.4152693542632893,0.005708354263289306,True
+Appendix G,first_events/first_events_metrics.csv,"A | no A events | XGB_full, main threshold",AUPRC,0.075945,0.0769521320383899,0.0010071320383898963,True
+Appendix G,first_events/first_events_metrics.csv,"A | no A events | XGB_full, main threshold",AUPRC 95% CI,[0.067; 0.087],[0.068; 0.088],,True
+Appendix G,first_events/first_events_metrics.csv,"A | no A events | XGB_full, main threshold",sensitivity at 95% specificity,0.409561,0.4152693542632893,0.005708354263289306,True
+Appendix G,first_events/first_events_metrics.csv,A | no A events | XGB trained on naive windows,AUPRC,0.068315,0.0692894170698006,0.0009744170698006011,True
+Appendix G,first_events/first_events_metrics.csv,A | no A events | XGB trained on naive windows,AUPRC 95% CI,[0.060; 0.078],[0.061; 0.080],,True
+Appendix G,first_events/first_events_metrics.csv,A | no A events | XGB trained on naive windows,sensitivity at 95% specificity,0.39315,0.3942204780592223,0.0010704780592222796,True
+Appendix G,first_events/first_events_metrics.csv,"A | no A events | XGB on naive windows, no long history",AUPRC,0.070571,0.0621750022394975,-0.008395997760502497,True
+Appendix G,first_events/first_events_metrics.csv,"A | no A events | XGB on naive windows, no long history",AUPRC 95% CI,[0.063; 0.080],[0.054; 0.072],,True
+Appendix G,first_events/first_events_metrics.csv,"A | no A events | XGB on naive windows, no long history",sensitivity at 95% specificity,0.398145,0.3810203353549768,-0.017124664645023213,True
+Appendix G,first_events/first_events_metrics.csv,A | no A events | LR on naive windows (BP and static only),AUPRC,0.062067,0.0648717852699928,0.002804785269992796,True
+Appendix G,first_events/first_events_metrics.csv,A | no A events | LR on naive windows (BP and static only),AUPRC 95% CI,[0.055; 0.072],[0.058; 0.073],,True
+Appendix G,first_events/first_events_metrics.csv,A | no A events | LR on naive windows (BP and static only),sensitivity at 95% specificity,0.411345,0.4156261148769176,0.004281114876917569,True
+Appendix G,first_events/first_events_metrics.csv,A | no A events | rule: max SBP,AUPRC,0.037605,0.0376045524199086,-4.47580091399169e-07,False
+Appendix G,first_events/first_events_metrics.csv,A | no A events | rule: max SBP,AUPRC 95% CI,[0.034; 0.042],[0.034; 0.042],,False
+Appendix G,first_events/first_events_metrics.csv,A | no A events | rule: max SBP,sensitivity at 95% specificity,0.302176,0.3021762397431323,2.3974313229091493e-07,False
+Appendix G,first_events/first_events_metrics.csv,A | no A events | rule: mean SBP,AUPRC,0.043398,0.0433981173612621,1.1736126209749287e-07,False
+Appendix G,first_events/first_events_metrics.csv,A | no A events | rule: mean SBP,AUPRC 95% CI,[0.038; 0.050],[0.038; 0.050],,False
+Appendix G,first_events/first_events_metrics.csv,A | no A events | rule: mean SBP,sensitivity at 95% specificity,0.307884,0.3078844095611844,4.0956118441126677e-07,False
+Appendix G,first_events/first_events_metrics.csv,A | no A events | rule: share SBP ≥ 160,AUPRC,0.048528,0.0485283997836843,3.997836842961622e-07,False
+Appendix G,first_events/first_events_metrics.csv,A | no A events | rule: share SBP ≥ 160,AUPRC 95% CI,[0.043; 0.056],[0.043; 0.056],,False
+Appendix G,first_events/first_events_metrics.csv,A | no A events | rule: share SBP ≥ 160,sensitivity at 95% specificity,0.36675,0.3667499108098466,-8.919015342945258e-08,False
+Appendix G,first_events/first_events_metrics.csv,A | no A events | rule: last SBP,AUPRC,0.033901,0.0339013647829848,3.647829847977513e-07,False
+Appendix G,first_events/first_events_metrics.csv,A | no A events | rule: last SBP,AUPRC 95% CI,[0.030; 0.039],[0.030; 0.039],,False
+Appendix G,first_events/first_events_metrics.csv,A | no A events | rule: last SBP,sensitivity at 95% specificity,0.245451,0.2454513021762397,3.0217623969708285e-07,False
+Appendix G,first_events/first_events_metrics.csv,A | no BP alerts | XGB_full (trained on all windows),AUPRC,0.037511,0.0362587234798095,-0.0012522765201905053,True
+Appendix G,first_events/first_events_metrics.csv,A | no BP alerts | XGB_full (trained on all windows),AUPRC 95% CI,[0.031; 0.047],[0.030; 0.045],,True
+Appendix G,first_events/first_events_metrics.csv,A | no BP alerts | XGB_full (trained on all windows),sensitivity at 95% specificity,0.353208,0.3607547169811321,0.007546716981132073,True
+Appendix G,first_events/first_events_metrics.csv,"A | no BP alerts | XGB_full, main threshold",AUPRC,0.037511,0.0362587234798095,-0.0012522765201905053,True
+Appendix G,first_events/first_events_metrics.csv,"A | no BP alerts | XGB_full, main threshold",AUPRC 95% CI,[0.031; 0.047],[0.030; 0.045],,True
+Appendix G,first_events/first_events_metrics.csv,"A | no BP alerts | XGB_full, main threshold",sensitivity at 95% specificity,0.353208,0.3607547169811321,0.007546716981132073,True
+Appendix G,first_events/first_events_metrics.csv,A | no BP alerts | XGB trained on naive windows,AUPRC,0.033159,0.0314708848245043,-0.0016881151754956983,True
+Appendix G,first_events/first_events_metrics.csv,A | no BP alerts | XGB trained on naive windows,AUPRC 95% CI,[0.028; 0.041],[0.026; 0.039],,True
+Appendix G,first_events/first_events_metrics.csv,A | no BP alerts | XGB trained on naive windows,sensitivity at 95% specificity,0.353962,0.3418867924528302,-0.012075207547169786,True
+Appendix G,first_events/first_events_metrics.csv,"A | no BP alerts | XGB on naive windows, no long history",AUPRC,0.034541,0.0297672866064344,-0.004773713393565603,True
+Appendix G,first_events/first_events_metrics.csv,"A | no BP alerts | XGB on naive windows, no long history",AUPRC 95% CI,[0.029; 0.042],[0.025; 0.037],,True
+Appendix G,first_events/first_events_metrics.csv,"A | no BP alerts | XGB on naive windows, no long history",sensitivity at 95% specificity,0.36,0.340377358490566,-0.01962264150943399,True
+Appendix G,first_events/first_events_metrics.csv,A | no BP alerts | LR on naive windows (BP and static only),AUPRC,0.032038,0.0349991427112242,0.0029611427112242045,True
+Appendix G,first_events/first_events_metrics.csv,A | no BP alerts | LR on naive windows (BP and static only),AUPRC 95% CI,[0.027; 0.040],[0.029; 0.043],,True
+Appendix G,first_events/first_events_metrics.csv,A | no BP alerts | LR on naive windows (BP and static only),sensitivity at 95% specificity,0.359245,0.36,0.0007550000000000057,True
+Appendix G,first_events/first_events_metrics.csv,A | no BP alerts | rule: max SBP,AUPRC,0.021414,0.0214139276127175,-7.23872824980043e-08,False
+Appendix G,first_events/first_events_metrics.csv,A | no BP alerts | rule: max SBP,AUPRC 95% CI,[0.018; 0.026],[0.018; 0.026],,False
+Appendix G,first_events/first_events_metrics.csv,A | no BP alerts | rule: max SBP,sensitivity at 95% specificity,0.289057,0.2890566037735849,-3.9622641512249146e-07,False
+Appendix G,first_events/first_events_metrics.csv,A | no BP alerts | rule: mean SBP,AUPRC,0.017984,0.0179835481347329,-4.5186526709956043e-07,False
+Appendix G,first_events/first_events_metrics.csv,A | no BP alerts | rule: mean SBP,AUPRC 95% CI,[0.015; 0.022],[0.015; 0.022],,False
+Appendix G,first_events/first_events_metrics.csv,A | no BP alerts | rule: mean SBP,sensitivity at 95% specificity,0.229434,0.2294339622641509,-3.7735849112152664e-08,False
+Appendix G,first_events/first_events_metrics.csv,A | no BP alerts | rule: share SBP ≥ 160,AUPRC,0.025738,0.0257375223488033,-4.776511966994579e-07,False
+Appendix G,first_events/first_events_metrics.csv,A | no BP alerts | rule: share SBP ≥ 160,AUPRC 95% CI,[0.021; 0.031],[0.021; 0.031],,False
+Appendix G,first_events/first_events_metrics.csv,A | no BP alerts | rule: share SBP ≥ 160,sensitivity at 95% specificity,0.326792,0.3267924528301887,4.5283018867969815e-07,False
+Appendix G,first_events/first_events_metrics.csv,A | no BP alerts | rule: last SBP,AUPRC,0.015176,0.015176332948189,3.329481889999958e-07,False
+Appendix G,first_events/first_events_metrics.csv,A | no BP alerts | rule: last SBP,AUPRC 95% CI,[0.013; 0.018],[0.013; 0.018],,False
+Appendix G,first_events/first_events_metrics.csv,A | no BP alerts | rule: last SBP,sensitivity at 95% specificity,0.190189,0.190188679245283,-3.2075471700920843e-07,False
+Appendix G,first_events/first_events_metrics.csv,B | no B events | XGB_full (trained on all windows),AUPRC,0.167113,0.1679323898802578,0.000819389880257787,True
+Appendix G,first_events/first_events_metrics.csv,B | no B events | XGB_full (trained on all windows),AUPRC 95% CI,[0.154; 0.181],[0.155; 0.182],,True
+Appendix G,first_events/first_events_metrics.csv,B | no B events | XGB_full (trained on all windows),sensitivity at 95% specificity,0.464819,0.4683724235963042,0.003553423596304228,True
+Appendix G,first_events/first_events_metrics.csv,"B | no B events | XGB_full, main threshold",AUPRC,0.167113,0.1679323898802578,0.000819389880257787,True
+Appendix G,first_events/first_events_metrics.csv,"B | no B events | XGB_full, main threshold",AUPRC 95% CI,[0.154; 0.181],[0.155; 0.182],,True
+Appendix G,first_events/first_events_metrics.csv,"B | no B events | XGB_full, main threshold",sensitivity at 95% specificity,0.464819,0.4683724235963042,0.003553423596304228,True
+Appendix G,first_events/first_events_metrics.csv,B | no B events | XGB trained on naive windows,AUPRC,0.153913,0.152711143126899,-0.0012018568731009815,True
+Appendix G,first_events/first_events_metrics.csv,B | no B events | XGB trained on naive windows,AUPRC 95% CI,[0.142; 0.167],[0.141; 0.165],,True
+Appendix G,first_events/first_events_metrics.csv,B | no B events | XGB trained on naive windows,sensitivity at 95% specificity,0.442253,0.4454513148542999,0.0031983148542998885,True
+Appendix G,first_events/first_events_metrics.csv,"B | no B events | XGB on naive windows, no long history",AUPRC,0.148931,0.1492318378248096,0.00030083782480958,False
+Appendix G,first_events/first_events_metrics.csv,"B | no B events | XGB on naive windows, no long history",AUPRC 95% CI,[0.137; 0.161],[0.138; 0.162],,True
+Appendix G,first_events/first_events_metrics.csv,"B | no B events | XGB on naive windows, no long history",sensitivity at 95% specificity,0.428927,0.4363894811656005,0.007462481165600499,True
+Appendix G,first_events/first_events_metrics.csv,B | no B events | LR on naive windows (BP and static only),AUPRC,0.138711,0.1387736064736694,6.260647366940209e-05,False
+Appendix G,first_events/first_events_metrics.csv,B | no B events | LR on naive windows (BP and static only),AUPRC 95% CI,[0.128; 0.150],[0.128; 0.150],,False
+Appendix G,first_events/first_events_metrics.csv,B | no B events | LR on naive windows (BP and static only),sensitivity at 95% specificity,0.403696,0.4038734896943852,0.00017748969438519113,False
+Appendix G,first_events/first_events_metrics.csv,B | no B events | rule: max SBP,AUPRC,0.050465,0.0504652529313832,2.5293138319892883e-07,False
+Appendix G,first_events/first_events_metrics.csv,B | no B events | rule: max SBP,AUPRC 95% CI,[0.047; 0.056],[0.047; 0.056],,False
+Appendix G,first_events/first_events_metrics.csv,B | no B events | rule: max SBP,sensitivity at 95% specificity,0.170576,0.1705756929637526,-3.0703624739891744e-07,False
+Appendix G,first_events/first_events_metrics.csv,B | no B events | rule: mean SBP,AUPRC,0.105546,0.1055462032116979,2.032116978994969e-07,False
+Appendix G,first_events/first_events_metrics.csv,B | no B events | rule: mean SBP,AUPRC 95% CI,[0.095; 0.118],[0.095; 0.118],,False
+Appendix G,first_events/first_events_metrics.csv,B | no B events | rule: mean SBP,sensitivity at 95% specificity,0.316276,0.316275764036958,-2.3596304199458018e-07,False
+Appendix G,first_events/first_events_metrics.csv,B | no B events | rule: share SBP ≥ 160,AUPRC,0.075834,0.0758338036162283,-1.9638377170283494e-07,False
+Appendix G,first_events/first_events_metrics.csv,B | no B events | rule: share SBP ≥ 160,AUPRC 95% CI,[0.067; 0.086],[0.067; 0.086],,False
+Appendix G,first_events/first_events_metrics.csv,B | no B events | rule: share SBP ≥ 160,sensitivity at 95% specificity,0.274876,0.2748756218905472,-3.781094528032547e-07,False
+Appendix G,first_events/first_events_metrics.csv,B | no B events | rule: last SBP,AUPRC,0.062734,0.06273435681812,3.56818119995328e-07,False
+Appendix G,first_events/first_events_metrics.csv,B | no B events | rule: last SBP,AUPRC 95% CI,[0.058; 0.068],[0.058; 0.068],,False
+Appendix G,first_events/first_events_metrics.csv,B | no B events | rule: last SBP,sensitivity at 95% specificity,0.197584,0.1975835110163468,-4.889836532073755e-07,False
+Appendix G,first_events/first_events_metrics.csv,B | no BP alerts | XGB_full (trained on all windows),AUPRC,0.151922,0.153292520417207,0.0013705204172070051,True
+Appendix G,first_events/first_events_metrics.csv,B | no BP alerts | XGB_full (trained on all windows),AUPRC 95% CI,[0.139; 0.166],[0.140; 0.168],,True
+Appendix G,first_events/first_events_metrics.csv,B | no BP alerts | XGB_full (trained on all windows),sensitivity at 95% specificity,0.457294,0.4632135306553911,0.005919530655391136,True
+Appendix G,first_events/first_events_metrics.csv,"B | no BP alerts | XGB_full, main threshold",AUPRC,0.151922,0.153292520417207,0.0013705204172070051,True
+Appendix G,first_events/first_events_metrics.csv,"B | no BP alerts | XGB_full, main threshold",AUPRC 95% CI,[0.139; 0.166],[0.140; 0.168],,True
+Appendix G,first_events/first_events_metrics.csv,"B | no BP alerts | XGB_full, main threshold",sensitivity at 95% specificity,0.457294,0.4632135306553911,0.005919530655391136,True
+Appendix G,first_events/first_events_metrics.csv,B | no BP alerts | XGB trained on naive windows,AUPRC,0.141754,0.1398572842051783,-0.0018967157948217017,True
+Appendix G,first_events/first_events_metrics.csv,B | no BP alerts | XGB trained on naive windows,AUPRC 95% CI,[0.130; 0.155],[0.129; 0.152],,True
+Appendix G,first_events/first_events_metrics.csv,B | no BP alerts | XGB trained on naive windows,sensitivity at 95% specificity,0.445666,0.4403805496828752,-0.005285450317124796,True
+Appendix G,first_events/first_events_metrics.csv,"B | no BP alerts | XGB on naive windows, no long history",AUPRC,0.138029,0.1358620262268939,-0.0021669737731061234,True
+Appendix G,first_events/first_events_metrics.csv,"B | no BP alerts | XGB on naive windows, no long history",AUPRC 95% CI,[0.127; 0.150],[0.125; 0.148],,True
+Appendix G,first_events/first_events_metrics.csv,"B | no BP alerts | XGB on naive windows, no long history",sensitivity at 95% specificity,0.430233,0.4289640591966173,-0.0012689408033826899,True
+Appendix G,first_events/first_events_metrics.csv,B | no BP alerts | LR on naive windows (BP and static only),AUPRC,0.124732,0.1248244135256112,9.241352561120686e-05,False
+Appendix G,first_events/first_events_metrics.csv,B | no BP alerts | LR on naive windows (BP and static only),AUPRC 95% CI,[0.114; 0.136],[0.114; 0.137],,True
+Appendix G,first_events/first_events_metrics.csv,B | no BP alerts | LR on naive windows (BP and static only),sensitivity at 95% specificity,0.400634,0.400845665961945,0.00021166596194499565,False
+Appendix G,first_events/first_events_metrics.csv,B | no BP alerts | rule: max SBP,AUPRC,0.040566,0.0405656274470252,-3.725529747963807e-07,False
+Appendix G,first_events/first_events_metrics.csv,B | no BP alerts | rule: max SBP,AUPRC 95% CI,[0.037; 0.045],[0.037; 0.045],,False
+Appendix G,first_events/first_events_metrics.csv,B | no BP alerts | rule: max SBP,sensitivity at 95% specificity,0.160677,0.160676532769556,-4.6723044397345426e-07,False
+Appendix G,first_events/first_events_metrics.csv,B | no BP alerts | rule: mean SBP,AUPRC,0.088895,0.0888949737648932,-2.6235106795335916e-08,False
+Appendix G,first_events/first_events_metrics.csv,B | no BP alerts | rule: mean SBP,AUPRC 95% CI,[0.080; 0.100],[0.080; 0.100],,False
+Appendix G,first_events/first_events_metrics.csv,B | no BP alerts | rule: mean SBP,sensitivity at 95% specificity,0.301057,0.3010570824524313,8.245243127147361e-08,False
+Appendix G,first_events/first_events_metrics.csv,B | no BP alerts | rule: share SBP ≥ 160,AUPRC,0.054615,0.0546149429677531,-5.7032246897348315e-08,False
+Appendix G,first_events/first_events_metrics.csv,B | no BP alerts | rule: share SBP ≥ 160,AUPRC 95% CI,[0.048; 0.062],[0.048; 0.062],,False
+Appendix G,first_events/first_events_metrics.csv,B | no BP alerts | rule: share SBP ≥ 160,sensitivity at 95% specificity,0.247569,0.247568710359408,-2.896405920105316e-07,False
+Appendix G,first_events/first_events_metrics.csv,B | no BP alerts | rule: last SBP,AUPRC,0.053016,0.0530164453862913,4.4538629129925456e-07,False
+Appendix G,first_events/first_events_metrics.csv,B | no BP alerts | rule: last SBP,AUPRC 95% CI,[0.049; 0.057],[0.049; 0.057],,False
+Appendix G,first_events/first_events_metrics.csv,B | no BP alerts | rule: last SBP,sensitivity at 95% specificity,0.204228,0.2042283298097251,3.2980972511365003e-07,False
+"Appendix G, first episodes",first_events/first_episode_detection.csv,A | XGB_full (trained on all windows) | Macro F1 on naive validation windows,share detected,0.235091,0.2480553154710458,0.012964315471045817,True
+"Appendix G, first episodes",first_events/first_episode_detection.csv,A | XGB_full (trained on all windows) | Macro F1 on naive validation windows,alerts per patient-week (naive windows),0.027764,0.0319254369377817,0.0041614369377817005,True
+"Appendix G, first episodes",first_events/first_episode_detection.csv,"A | XGB_full, main threshold | main: Macro F1 on all validation windows",share detected,0.014693,0.0155574762316335,0.0008644762316335,True
+"Appendix G, first episodes",first_events/first_episode_detection.csv,"A | XGB_full, main threshold | main: Macro F1 on all validation windows",alerts per patient-week (naive windows),0.000617,0.0007317740601469,0.00011477406014689993,False
+"Appendix G, first episodes",first_events/first_episode_detection.csv,A | XGB trained on naive windows | Macro F1 on naive validation windows,share detected,0.221262,0.2324978392394122,0.01123583923941221,True
+"Appendix G, first episodes",first_events/first_episode_detection.csv,A | XGB trained on naive windows | Macro F1 on naive validation windows,alerts per patient-week (naive windows),0.03293,0.0319971794926981,-0.0009328205073019027,True
+"Appendix G, first episodes",first_events/first_episode_detection.csv,"A | XGB on naive windows, no long history | Macro F1 on naive validation windows",share detected,0.245462,0.2316335350043215,-0.013828464995678524,True
+"Appendix G, first episodes",first_events/first_episode_detection.csv,"A | XGB on naive windows, no long history | Macro F1 on naive validation windows",alerts per patient-week (naive windows),0.031911,0.0320832705585977,0.00017227055859769802,False
+"Appendix G, first episodes",first_events/first_episode_detection.csv,A | LR on naive windows (BP and static only) | Macro F1 on naive validation windows,share detected,0.242005,0.233362143474503,-0.008642856525497011,True
+"Appendix G, first episodes",first_events/first_episode_detection.csv,A | LR on naive windows (BP and static only) | Macro F1 on naive validation windows,alerts per patient-week (naive windows),0.036008,0.0319756567262232,-0.004032343273776801,True
+"Appendix G, first episodes",first_events/first_episode_detection.csv,A | rule: max SBP | Macro F1 on naive validation windows,share detected,0.27917,0.2791702679343129,2.67934312903062e-07,False
+"Appendix G, first episodes",first_events/first_episode_detection.csv,A | rule: max SBP | Macro F1 on naive validation windows,alerts per patient-week (naive windows),0.07995,0.0799499031987955,-9.680120449662155e-08,False
+"Appendix G, first episodes",first_events/first_episode_detection.csv,A | rule: mean SBP | Macro F1 on naive validation windows,share detected,0.145203,0.1452031114952463,1.1149524631326457e-07,False
+"Appendix G, first episodes",first_events/first_episode_detection.csv,A | rule: mean SBP | Macro F1 on naive validation windows,alerts per patient-week (naive windows),0.028941,0.028940946653261,-5.3346739001952637e-08,False
+"Appendix G, first episodes",first_events/first_episode_detection.csv,A | rule: share SBP ≥ 160 | Macro F1 on naive validation windows,share detected,0.227312,0.2273120138288677,1.3828867717613491e-08,False
+"Appendix G, first episodes",first_events/first_episode_detection.csv,A | rule: share SBP ≥ 160 | Macro F1 on naive validation windows,alerts per patient-week (naive windows),0.04575,0.045750227270165,2.2727016499995978e-07,False
+"Appendix G, first episodes",first_events/first_episode_detection.csv,A | rule: last SBP | Macro F1 on naive validation windows,share detected,0.199654,0.1996542783059637,2.7830596369127214e-07,False
+"Appendix G, first episodes",first_events/first_episode_detection.csv,A | rule: last SBP | Macro F1 on naive validation windows,alerts per patient-week (naive windows),0.03354,0.0335396444233999,-3.555766001014926e-07,False
+"Appendix G, first episodes",first_events/first_episode_detection.csv,B | XGB_full (trained on all windows) | Macro F1 on naive validation windows,share detected,0.329558,0.3244620611551529,-0.005095938844847103,True
+"Appendix G, first episodes",first_events/first_episode_detection.csv,B | XGB_full (trained on all windows) | Macro F1 on naive validation windows,alerts per patient-week (naive windows),0.076556,0.0735479518167223,-0.003008048183277698,True
+"Appendix G, first episodes",first_events/first_episode_detection.csv,"B | XGB_full, main threshold | main: Macro F1 on all validation windows",share detected,0.031144,0.0339750849377123,0.0028310849377122978,True
+"Appendix G, first episodes",first_events/first_episode_detection.csv,"B | XGB_full, main threshold | main: Macro F1 on all validation windows",alerts per patient-week (naive windows),0.005326,0.005886249248983,0.0005602492489829997,True
+"Appendix G, first episodes",first_events/first_episode_detection.csv,B | XGB trained on naive windows | Macro F1 on naive validation windows,share detected,0.352775,0.3601359003397508,0.007360900339750787,True
+"Appendix G, first episodes",first_events/first_episode_detection.csv,B | XGB trained on naive windows | Macro F1 on naive validation windows,alerts per patient-week (naive windows),0.088087,0.086320164682012,-0.0017668353179880053,True
+"Appendix G, first episodes",first_events/first_episode_detection.csv,"B | XGB on naive windows, no long history | Macro F1 on naive validation windows",share detected,0.333522,0.319365798414496,-0.014156201585503958,True
+"Appendix G, first episodes",first_events/first_episode_detection.csv,"B | XGB on naive windows, no long history | Macro F1 on naive validation windows",alerts per patient-week (naive windows),0.079288,0.0739702449546435,-0.005317755045356504,True
+"Appendix G, first episodes",first_events/first_episode_detection.csv,B | LR on naive windows (BP and static only) | Macro F1 on naive validation windows,share detected,0.276331,0.2814269535673839,0.005095953567383904,True
+"Appendix G, first episodes",first_events/first_episode_detection.csv,B | LR on naive windows (BP and static only) | Macro F1 on naive validation windows,alerts per patient-week (naive windows),0.074608,0.0764867673275615,0.001878767327561509,True
+"Appendix G, first episodes",first_events/first_episode_detection.csv,B | rule: max SBP | Macro F1 on naive validation windows,share detected,0.153454,0.153454133635334,1.3363533399313177e-07,False
+"Appendix G, first episodes",first_events/first_episode_detection.csv,B | rule: max SBP | Macro F1 on naive validation windows,alerts per patient-week (naive windows),0.093982,0.0939817687557249,-2.3124427508958156e-07,False
+"Appendix G, first episodes",first_events/first_episode_detection.csv,B | rule: mean SBP | Macro F1 on naive validation windows,share detected,0.207248,0.2072480181200453,1.812004532530942e-08,False
+"Appendix G, first episodes",first_events/first_episode_detection.csv,B | rule: mean SBP | Macro F1 on naive validation windows,alerts per patient-week (naive windows),0.063378,0.0633784435973958,4.435973958022421e-07,False
+"Appendix G, first episodes",first_events/first_episode_detection.csv,B | rule: share SBP ≥ 160 | Macro F1 on naive validation windows,share detected,0.187429,0.1874292185730464,2.18573046384396e-07,False
+"Appendix G, first episodes",first_events/first_episode_detection.csv,B | rule: share SBP ≥ 160 | Macro F1 on naive validation windows,alerts per patient-week (naive windows),0.06649,0.0664896236543253,-3.7634567469357894e-07,False
+"Appendix G, first episodes",first_events/first_episode_detection.csv,B | rule: last SBP | Macro F1 on naive validation windows,share detected,0.232163,0.232163080407701,8.040770099748684e-08,False
+"Appendix G, first episodes",first_events/first_episode_detection.csv,B | rule: last SBP | Macro F1 on naive validation windows,alerts per patient-week (naive windows),0.08769,0.0876904628234297,4.6282342969217183e-07,False
+"Section 5.4, temporal A",temporal_metrics_A.csv,all patients | Stack_full,AUPRC,0.46272,0.4612757336779349,-0.0014442663220651242,True
+"Section 5.4, temporal A",temporal_metrics_A.csv,all patients | Stack_full,AUPRC 95% CI,[0.407; 0.514],[0.405; 0.511],,True
+"Section 5.4, temporal A",temporal_metrics_A.csv,all patients | ClusterBP_full,AUPRC,0.459486,0.4606633444529251,0.001177344452925111,True
+"Section 5.4, temporal A",temporal_metrics_A.csv,all patients | ClusterBP_full,AUPRC 95% CI,[0.404; 0.510],[0.405; 0.511],,True
+"Section 5.4, temporal A",temporal_metrics_A.csv,all patients | Blend_global_full,AUPRC,0.46206,0.4609347164477487,-0.0011252835522513327,True
+"Section 5.4, temporal A",temporal_metrics_A.csv,all patients | Blend_global_full,AUPRC 95% CI,[0.406; 0.513],[0.405; 0.511],,True
+"Section 5.4, temporal A",temporal_metrics_A.csv,all patients | XGB_full,AUPRC,0.458953,0.4573189996511272,-0.0016340003488727883,True
+"Section 5.4, temporal A",temporal_metrics_A.csv,all patients | XGB_full,AUPRC 95% CI,[0.402; 0.511],[0.401; 0.508],,True
+"Section 5.4, temporal A",temporal_metrics_A.csv,all patients | LR,AUPRC,0.431602,0.4315285984508468,-7.340154915319586e-05,False
+"Section 5.4, temporal A",temporal_metrics_A.csv,all patients | LR,AUPRC 95% CI,[0.376; 0.482],[0.376; 0.482],,False
+"Section 5.4, temporal A",temporal_metrics_A.csv,all patients | GRU,AUPRC,0.409225,0.409224618476514,-3.8152348602604746e-07,False
+"Section 5.4, temporal A",temporal_metrics_A.csv,all patients | GRU,AUPRC 95% CI,[0.355; 0.459],[0.355; 0.459],,False
+"Section 5.4, temporal A",temporal_metrics_A.csv,all patients | ClusterBP,AUPRC,0.413785,0.4114436018940582,-0.0023413981059418054,True
+"Section 5.4, temporal A",temporal_metrics_A.csv,all patients | ClusterBP,AUPRC 95% CI,[0.360; 0.465],[0.357; 0.463],,True
+"Section 5.4, temporal A",temporal_metrics_A.csv,all patients | Blend_global,AUPRC,0.411788,0.4185213075105109,0.006733307510510933,True
+"Section 5.4, temporal A",temporal_metrics_A.csv,all patients | Blend_global,AUPRC 95% CI,[0.356; 0.464],[0.363; 0.470],,True
+"Section 5.4, temporal A",temporal_metrics_A.csv,all patients | XGB_paper6,AUPRC,0.350899,0.3518722055659591,0.0009732055659590899,True
+"Section 5.4, temporal A",temporal_metrics_A.csv,all patients | XGB_paper6,AUPRC 95% CI,[0.296; 0.406],[0.296; 0.406],,False
+"Section 5.4, temporal A",temporal_metrics_A.csv,all patients | rule_maxSBP,AUPRC,0.280525,0.2805249848071856,-1.5192814450948333e-08,False
+"Section 5.4, temporal A",temporal_metrics_A.csv,all patients | rule_maxSBP,AUPRC 95% CI,[0.237; 0.327],[0.237; 0.327],,False
+"Section 5.4, temporal A",temporal_metrics_A.csv,all patients | rule_persist,AUPRC,0.251377,0.2513769820349533,-1.796504672801902e-08,False
+"Section 5.4, temporal A",temporal_metrics_A.csv,all patients | rule_persist,AUPRC 95% CI,[0.201; 0.301],[0.201; 0.301],,False
+"Section 5.4, temporal A",temporal_metrics_A.csv,new patients | Stack_full,AUPRC,0.3286,0.3284061672379877,-0.0001938327620122915,True
+"Section 5.4, temporal A",temporal_metrics_A.csv,new patients | Stack_full,AUPRC 95% CI,[0.238; 0.422],[0.239; 0.422],,True
+"Section 5.4, temporal A",temporal_metrics_A.csv,new patients | ClusterBP_full,AUPRC,0.328624,0.3284760744475249,-0.0001479255524751144,True
+"Section 5.4, temporal A",temporal_metrics_A.csv,new patients | ClusterBP_full,AUPRC 95% CI,[0.235; 0.422],[0.237; 0.420],,True
+"Section 5.4, temporal A",temporal_metrics_A.csv,new patients | Blend_global_full,AUPRC,0.328619,0.3283359228060616,-0.0002830771939383858,True
+"Section 5.4, temporal A",temporal_metrics_A.csv,new patients | Blend_global_full,AUPRC 95% CI,[0.236; 0.420],[0.238; 0.422],,True
+"Section 5.4, temporal A",temporal_metrics_A.csv,new patients | XGB_full,AUPRC,0.323988,0.3237214161848232,-0.00026658381517680185,False
+"Section 5.4, temporal A",temporal_metrics_A.csv,new patients | XGB_full,AUPRC 95% CI,[0.235; 0.418],[0.233; 0.420],,True
+"Section 5.4, temporal A",temporal_metrics_A.csv,new patients | LR,AUPRC,0.297638,0.3021151620733129,0.00447716207331289,True
+"Section 5.4, temporal A",temporal_metrics_A.csv,new patients | LR,AUPRC 95% CI,[0.209; 0.393],[0.213; 0.395],,True
+"Section 5.4, temporal A",temporal_metrics_A.csv,new patients | GRU,AUPRC,0.298815,0.2988148294695137,-1.7053048628756784e-07,False
+"Section 5.4, temporal A",temporal_metrics_A.csv,new patients | GRU,AUPRC 95% CI,[0.207; 0.391],[0.207; 0.391],,False
+"Section 5.4, temporal A",temporal_metrics_A.csv,new patients | ClusterBP,AUPRC,0.300651,0.2983226106196721,-0.002328389380327922,True
+"Section 5.4, temporal A",temporal_metrics_A.csv,new patients | ClusterBP,AUPRC 95% CI,[0.209; 0.395],[0.206; 0.396],,True
+"Section 5.4, temporal A",temporal_metrics_A.csv,new patients | Blend_global,AUPRC,0.307091,0.3065552606606536,-0.0005357393393464194,False
+"Section 5.4, temporal A",temporal_metrics_A.csv,new patients | Blend_global,AUPRC 95% CI,[0.216; 0.406],[0.214; 0.406],,True
+"Section 5.4, temporal A",temporal_metrics_A.csv,new patients | XGB_paper6,AUPRC,0.267573,0.2612470290118898,-0.006325970988110219,True
+"Section 5.4, temporal A",temporal_metrics_A.csv,new patients | XGB_paper6,AUPRC 95% CI,[0.180; 0.367],[0.171; 0.362],,True
+"Section 5.4, temporal A",temporal_metrics_A.csv,new patients | rule_maxSBP,AUPRC,0.194129,0.1941291671119455,1.6711194550378394e-07,False
+"Section 5.4, temporal A",temporal_metrics_A.csv,new patients | rule_maxSBP,AUPRC 95% CI,[0.130; 0.279],[0.130; 0.279],,False
+"Section 5.4, temporal A",temporal_metrics_A.csv,new patients | rule_persist,AUPRC,0.158553,0.1585529485172416,-5.1482758389731487e-08,False
+"Section 5.4, temporal A",temporal_metrics_A.csv,new patients | rule_persist,AUPRC 95% CI,[0.093; 0.239],[0.093; 0.239],,False
+"Section 5.4, temporal B",temporal_metrics_B.csv,all patients | Stack_full,AUPRC,0.698038,0.6989637194930962,0.0009257194930961665,True
+"Section 5.4, temporal B",temporal_metrics_B.csv,all patients | Stack_full,AUPRC 95% CI,[0.672; 0.724],[0.673; 0.724],,True
+"Section 5.4, temporal B",temporal_metrics_B.csv,all patients | ClusterBP_full,AUPRC,0.695418,0.6941823302687093,-0.001235669731290634,True
+"Section 5.4, temporal B",temporal_metrics_B.csv,all patients | ClusterBP_full,AUPRC 95% CI,[0.669; 0.721],[0.668; 0.719],,True
+"Section 5.4, temporal B",temporal_metrics_B.csv,all patients | Blend_global_full,AUPRC,0.697893,0.6981582532055159,0.00026525320551595843,False
+"Section 5.4, temporal B",temporal_metrics_B.csv,all patients | Blend_global_full,AUPRC 95% CI,[0.672; 0.723],[0.672; 0.724],,True
+"Section 5.4, temporal B",temporal_metrics_B.csv,all patients | XGB_full,AUPRC,0.696681,0.6979548259717159,0.0012738259717158806,True
+"Section 5.4, temporal B",temporal_metrics_B.csv,all patients | XGB_full,AUPRC 95% CI,[0.671; 0.723],[0.672; 0.724],,True
+"Section 5.4, temporal B",temporal_metrics_B.csv,all patients | LR,AUPRC,0.662799,0.6628128402735814,1.384027358142248e-05,False
+"Section 5.4, temporal B",temporal_metrics_B.csv,all patients | LR,AUPRC 95% CI,[0.635; 0.690],[0.635; 0.690],,False
+"Section 5.4, temporal B",temporal_metrics_B.csv,all patients | GRU,AUPRC,0.644822,0.6448223585634331,3.585634330560694e-07,False
+"Section 5.4, temporal B",temporal_metrics_B.csv,all patients | GRU,AUPRC 95% CI,[0.618; 0.672],[0.618; 0.672],,False
+"Section 5.4, temporal B",temporal_metrics_B.csv,all patients | ClusterBP,AUPRC,0.639623,0.6433175409302752,0.003694540930275103,True
+"Section 5.4, temporal B",temporal_metrics_B.csv,all patients | ClusterBP,AUPRC 95% CI,[0.613; 0.667],[0.618; 0.671],,True
+"Section 5.4, temporal B",temporal_metrics_B.csv,all patients | Blend_global,AUPRC,0.645024,0.64260584112384,-0.002418158876160037,True
+"Section 5.4, temporal B",temporal_metrics_B.csv,all patients | Blend_global,AUPRC 95% CI,[0.619; 0.672],[0.617; 0.670],,True
+"Section 5.4, temporal B",temporal_metrics_B.csv,all patients | XGB_paper6,AUPRC,0.519074,0.5212923488549271,0.00221834885492711,True
+"Section 5.4, temporal B",temporal_metrics_B.csv,all patients | XGB_paper6,AUPRC 95% CI,[0.489; 0.552],[0.491; 0.555],,True
+"Section 5.4, temporal B",temporal_metrics_B.csv,all patients | rule_maxSBP,AUPRC,0.325415,0.3254154132914259,4.1329142591584045e-07,False
+"Section 5.4, temporal B",temporal_metrics_B.csv,all patients | rule_maxSBP,AUPRC 95% CI,[0.300; 0.354],[0.300; 0.354],,False
+"Section 5.4, temporal B",temporal_metrics_B.csv,all patients | rule_persist,AUPRC,0.472455,0.4724550682679671,6.826796711267846e-08,False
+"Section 5.4, temporal B",temporal_metrics_B.csv,all patients | rule_persist,AUPRC 95% CI,[0.444; 0.501],[0.444; 0.501],,False
+"Section 5.4, temporal B",temporal_metrics_B.csv,new patients | Stack_full,AUPRC,0.625479,0.6300518460199497,0.004572846019949672,True
+"Section 5.4, temporal B",temporal_metrics_B.csv,new patients | Stack_full,AUPRC 95% CI,[0.525; 0.711],[0.530; 0.715],,True
+"Section 5.4, temporal B",temporal_metrics_B.csv,new patients | ClusterBP_full,AUPRC,0.62239,0.625699403866503,0.0033094038665030245,True
+"Section 5.4, temporal B",temporal_metrics_B.csv,new patients | ClusterBP_full,AUPRC 95% CI,[0.522; 0.707],[0.524; 0.711],,True
+"Section 5.4, temporal B",temporal_metrics_B.csv,new patients | Blend_global_full,AUPRC,0.625408,0.6286643684734111,0.003256368473411153,True
+"Section 5.4, temporal B",temporal_metrics_B.csv,new patients | Blend_global_full,AUPRC 95% CI,[0.525; 0.710],[0.529; 0.714],,True
+"Section 5.4, temporal B",temporal_metrics_B.csv,new patients | XGB_full,AUPRC,0.62246,0.6275829436865556,0.005122943686555637,True
+"Section 5.4, temporal B",temporal_metrics_B.csv,new patients | XGB_full,AUPRC 95% CI,[0.523; 0.707],[0.528; 0.712],,True
+"Section 5.4, temporal B",temporal_metrics_B.csv,new patients | LR,AUPRC,0.572437,0.5731943230897598,0.0007573230897598426,True
+"Section 5.4, temporal B",temporal_metrics_B.csv,new patients | LR,AUPRC 95% CI,[0.475; 0.665],[0.475; 0.665],,False
+"Section 5.4, temporal B",temporal_metrics_B.csv,new patients | GRU,AUPRC,0.575414,0.5754136630211913,-3.369788086349246e-07,False
+"Section 5.4, temporal B",temporal_metrics_B.csv,new patients | GRU,AUPRC 95% CI,[0.475; 0.666],[0.475; 0.666],,False
+"Section 5.4, temporal B",temporal_metrics_B.csv,new patients | ClusterBP,AUPRC,0.54476,0.5532208148105159,0.00846081481051586,True
+"Section 5.4, temporal B",temporal_metrics_B.csv,new patients | ClusterBP,AUPRC 95% CI,[0.448; 0.633],[0.454; 0.642],,True
+"Section 5.4, temporal B",temporal_metrics_B.csv,new patients | Blend_global,AUPRC,0.545395,0.5379102006959402,-0.007484799304059764,True
+"Section 5.4, temporal B",temporal_metrics_B.csv,new patients | Blend_global,AUPRC 95% CI,[0.449; 0.636],[0.443; 0.629],,True
+"Section 5.4, temporal B",temporal_metrics_B.csv,new patients | XGB_paper6,AUPRC,0.347609,0.3513947366950138,0.0037857366950138083,True
+"Section 5.4, temporal B",temporal_metrics_B.csv,new patients | XGB_paper6,AUPRC 95% CI,[0.280; 0.422],[0.286; 0.422],,True
+"Section 5.4, temporal B",temporal_metrics_B.csv,new patients | rule_maxSBP,AUPRC,0.246208,0.2462076104218516,-3.8957814840756555e-07,False
+"Section 5.4, temporal B",temporal_metrics_B.csv,new patients | rule_maxSBP,AUPRC 95% CI,[0.197; 0.306],[0.197; 0.306],,False
+"Section 5.4, temporal B",temporal_metrics_B.csv,new patients | rule_persist,AUPRC,0.429347,0.4293470783531211,7.835312110238135e-08,False
+"Section 5.4, temporal B",temporal_metrics_B.csv,new patients | rule_persist,AUPRC 95% CI,[0.336; 0.517],[0.336; 0.517],,False
+"Section 5.4, regions",regions_pooled.csv,A | ClusterBP v2 (stacking),AUPRC,0.489947,0.4892660095250196,-0.0006809904749804363,True
+"Section 5.4, regions",regions_pooled.csv,A | XGB_full,AUPRC,0.486482,0.4854792602345154,-0.0010027397654846504,True
+"Section 5.4, regions",regions_pooled.csv,A | GRU,AUPRC,0.437208,0.4372083059501538,3.059501538227316e-07,False
+"Section 5.4, regions",regions_pooled.csv,B | ClusterBP v2 (stacking),AUPRC,0.713843,0.7142989416007809,0.00045594160078088475,False
+"Section 5.4, regions",regions_pooled.csv,B | XGB_full,AUPRC,0.711897,0.7124022489993078,0.0005052489993078169,False
+"Section 5.4, regions",regions_pooled.csv,B | GRU,AUPRC,0.664905,0.6649049478543576,-5.21456423596689e-08,False
+"Table H1, A",interpret/xgb_groups_A.csv,SBP: peaks,"SHAP, share",0.246484,0.2575066,0.011022599999999966,True
+"Table H1, A",interpret/xgb_groups_A.csv,SBP: peaks,"Permutation, share",0.236918,0.2277652225798592,-0.009152777420140784,True
+"Table H1, A",interpret/xgb_groups_A.csv,Long BP history (30–90 days),"SHAP, share",0.203921,0.20065331,-0.0032676899999999898,True
+"Table H1, A",interpret/xgb_groups_A.csv,Long BP history (30–90 days),"Permutation, share",0.084426,0.0814413664546438,-0.002984633545356205,True
+"Table H1, A",interpret/xgb_groups_A.csv,Long event history,"SHAP, share",0.151771,0.15833089,0.006559890000000013,True
+"Table H1, A",interpret/xgb_groups_A.csv,Long event history,"Permutation, share",0.369077,0.4201401559353869,0.051063155935386906,True
+"Table H1, A",interpret/xgb_groups_A.csv,Event history,"SHAP, share",0.105591,0.09912737,-0.006463629999999998,True
+"Table H1, A",interpret/xgb_groups_A.csv,Event history,"Permutation, share",0.125048,0.0994759400608301,-0.02557205993916989,True
+"Table H1, A",interpret/xgb_groups_A.csv,SBP: level,"SHAP, share",0.055335,0.05279131,-0.0025436900000000012,True
+"Table H1, A",interpret/xgb_groups_A.csv,SBP: level,"Permutation, share",0.0204,0.0166782770712147,-0.0037217229287853024,True
+"Table H1, A",interpret/xgb_groups_A.csv,DBP,"SHAP, share",0.048487,0.047357135,-0.0011298650000000007,True
+"Table H1, A",interpret/xgb_groups_A.csv,DBP,"Permutation, share",0.034385,0.0334016460041742,-0.0009833539958257961,True
+"Table H1, A",interpret/xgb_groups_A.csv,SBP: variability,"SHAP, share",0.039674,0.039325405,-0.00034859500000000015,True
+"Table H1, A",interpret/xgb_groups_A.csv,SBP: variability,"Permutation, share",0.013817,0.0134180704957559,-0.00039892950424409886,True
+"Table H1, A",interpret/xgb_groups_A.csv,Measurement regime,"SHAP, share",0.032455,0.030023504,-0.0024314959999999983,True
+"Table H1, A",interpret/xgb_groups_A.csv,Measurement regime,"Permutation, share",0.053616,0.0442429344049266,-0.0093730655950734,True
+"Table H1, A",interpret/xgb_groups_A.csv,SBP: dynamics,"SHAP, share",0.031235,0.030667594,-0.0005674059999999995,False
+"Table H1, A",interpret/xgb_groups_A.csv,SBP: dynamics,"Permutation, share",0.043027,0.0456390701561606,0.0026120701561605994,True
+"Table H1, A",interpret/xgb_groups_A.csv,HR,"SHAP, share",0.028739,0.027387878,-0.0013511219999999997,True
+"Table H1, A",interpret/xgb_groups_A.csv,HR,"Permutation, share",0.005884,0.0045204182987352,-0.0013635817012648006,True
+"Table H1, A",interpret/xgb_groups_A.csv,Patient,"SHAP, share",0.028171,0.027333695,-0.000837305,True
+"Table H1, A",interpret/xgb_groups_A.csv,Patient,"Permutation, share",0.004722,0.0033834656248366,-0.0013385343751633996,True
+"Table H1, A",interpret/xgb_groups_A.csv,Pulse pressure,"SHAP, share",0.01497,0.017138887,0.002168886999999998,True
+"Table H1, A",interpret/xgb_groups_A.csv,Pulse pressure,"Permutation, share",0.006748,0.0077137585071095,0.0009657585071095,True
+"Table H1, A",interpret/xgb_groups_A.csv,GDTW phenotype,"SHAP, share",0.013167,0.012356376,-0.0008106239999999994,True
+"Table H1, A",interpret/xgb_groups_A.csv,GDTW phenotype,"Permutation, share",0.00193,0.0021796744063664,0.0002496744063664,False
+"Table H1, B",interpret/xgb_groups_B.csv,Long BP history (30–90 days),"SHAP, share",0.266572,0.2600151,-0.006556899999999977,True
+"Table H1, B",interpret/xgb_groups_B.csv,Long BP history (30–90 days),"Permutation, share",0.259642,0.2435175277259091,-0.01612447227409089,True
+"Table H1, B",interpret/xgb_groups_B.csv,Event history,"SHAP, share",0.199408,0.19370048,-0.005707519999999994,True
+"Table H1, B",interpret/xgb_groups_B.csv,Event history,"Permutation, share",0.229817,0.2232110849264685,-0.006605915073531504,True
+"Table H1, B",interpret/xgb_groups_B.csv,Long event history,"SHAP, share",0.181864,0.19411787,0.01225387,True
+"Table H1, B",interpret/xgb_groups_B.csv,Long event history,"Permutation, share",0.257848,0.2805074579947096,0.022659457994709586,True
+"Table H1, B",interpret/xgb_groups_B.csv,DBP,"SHAP, share",0.12073,0.12029687,-0.0004331300000000038,True
+"Table H1, B",interpret/xgb_groups_B.csv,DBP,"Permutation, share",0.125163,0.1214258658155862,-0.003737134184413793,True
+"Table H1, B",interpret/xgb_groups_B.csv,SBP: level,"SHAP, share",0.084657,0.08781427,0.0031572700000000037,True
+"Table H1, B",interpret/xgb_groups_B.csv,SBP: level,"Permutation, share",0.053355,0.0572750245088592,0.003920024508859199,True
+"Table H1, B",interpret/xgb_groups_B.csv,Measurement regime,"SHAP, share",0.041873,0.04086968,-0.001003320000000002,True
+"Table H1, B",interpret/xgb_groups_B.csv,Measurement regime,"Permutation, share",0.031727,0.0307030881658731,-0.0010239118341268984,True
+"Table H1, B",interpret/xgb_groups_B.csv,SBP: dynamics,"SHAP, share",0.022542,0.022300009,-0.00024199100000000043,True
+"Table H1, B",interpret/xgb_groups_B.csv,SBP: dynamics,"Permutation, share",0.021415,0.0214156620847148,6.620847147996434e-07,False
+"Table H1, B",interpret/xgb_groups_B.csv,Patient,"SHAP, share",0.020852,0.021116678,0.00026467800000000083,False
+"Table H1, B",interpret/xgb_groups_B.csv,Patient,"Permutation, share",0.001561,0.0017089621317916,0.00014796213179159995,False
+"Table H1, B",interpret/xgb_groups_B.csv,GDTW phenotype,"SHAP, share",0.017057,0.017665515,0.0006085150000000004,True
+"Table H1, B",interpret/xgb_groups_B.csv,GDTW phenotype,"Permutation, share",0.005978,0.0054154808995646,-0.0005625191004353996,True
+"Table H1, B",interpret/xgb_groups_B.csv,Pulse pressure,"SHAP, share",0.015121,0.013845446,-0.001275554,True
+"Table H1, B",interpret/xgb_groups_B.csv,Pulse pressure,"Permutation, share",0.005978,0.0055188453824721,-0.00045915461752790016,False
+"Table H1, B",interpret/xgb_groups_B.csv,SBP: peaks,"SHAP, share",0.012186,0.012436353,0.00025035300000000003,False
+"Table H1, B",interpret/xgb_groups_B.csv,SBP: peaks,"Permutation, share",0.003869,0.0060069633472222,0.0021379633472222003,True
+"Table H1, B",interpret/xgb_groups_B.csv,HR,"SHAP, share",0.011385,0.010903643,-0.00048135699999999997,False
+"Table H1, B",interpret/xgb_groups_B.csv,HR,"Permutation, share",0.003079,0.003093646502839,1.4646502838999709e-05,False
+"Table H1, B",interpret/xgb_groups_B.csv,SBP: variability,"SHAP, share",0.005753,0.0049180402,-0.0008349598,True
+"Table H1, B",interpret/xgb_groups_B.csv,SBP: variability,"Permutation, share",0.000567,0.0002003905139894,-0.0003666094860106,True

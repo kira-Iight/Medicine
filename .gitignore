@@ -26,3 +26,6 @@ patient_program.csv
 therapy.csv
 data/photo/cluster_representative_patients*.png
 data/photo/ts_clustering_examples.png
+
+# Individual case studies from the paper rerun
+results_v2_paper_fix/interpret/local_cases*

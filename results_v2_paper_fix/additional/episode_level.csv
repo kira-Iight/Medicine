@@ -1,0 +1,21 @@
+target,model,episodes,n,threshold,share detected,"lead time, days: median",Q1,Q3
+A,ClusterBP v2 (GRU + XGB_full stacking),all episodes,14506,"main (Macro F1 on inner validation, all windows)",0.6604853164207914,6.142893518517667,5.193043981482333,7.074814814815909
+A,ClusterBP v2 (GRU + XGB_full stacking),patient's first episode,1157,"main (Macro F1 on inner validation, all windows)",0.028522039757994815,4.366550925926276,2.064699074075179,5.9282407407408755
+A,XGB_full,all episodes,14506,"main (Macro F1 on inner validation, all windows)",0.6426306355990624,6.147557870370292,5.200474537035916,7.080813078703613
+A,XGB_full,patient's first episode,1157,"main (Macro F1 on inner validation, all windows)",0.015557476231633534,4.252268518519486,2.3445312500007276,5.434583333332739
+A,GRU,all episodes,14506,"main (Macro F1 on inner validation, all windows)",0.6451813042878809,6.075648148147593,5.107060185184309,7.000023148148102
+A,GRU,patient's first episode,1157,"main (Macro F1 on inner validation, all windows)",0.12618841832324978,4.212285879630144,2.419800347222008,6.159956597222845
+A,ClusterBP v1,all episodes,14506,"main (Macro F1 on inner validation, all windows)",0.6393905969943472,6.105937500000437,5.141510416666279,7.017719907407809
+A,ClusterBP v1,patient's first episode,1157,"main (Macro F1 on inner validation, all windows)",0.09593777009507347,4.3373842592591245,2.288929398147957,6.32211805555562
+A,rule: max SBP,all episodes,14506,"main (Macro F1 on inner validation, all windows)",0.6325658348269682,6.1642187500001455,5.2210358796310175,7.097037037038717
+A,rule: max SBP,patient's first episode,1157,"main (Macro F1 on inner validation, all windows)",0.08643042350907519,6.021342592592191,3.642358217591209,7.050818865741348
+B,ClusterBP v2 (GRU + XGB_full stacking),all episodes,87698,"main (Macro F1 on inner validation, all windows)",0.7942712490592716,12.795057870371238,11.80378472222219,13.73527777777781
+B,ClusterBP v2 (GRU + XGB_full stacking),patient's first episode,1766,"main (Macro F1 on inner validation, all windows)",0.04360135900339751,11.004050925927004,9.812430555553874,12.77545138889036
+B,XGB_full,all episodes,87698,"main (Macro F1 on inner validation, all windows)",0.7981823986864011,12.795706018518104,11.80480324074233,13.736296296297951
+B,XGB_full,patient's first episode,1766,"main (Macro F1 on inner validation, all windows)",0.03397508493771234,10.931666666667297,9.769467592593173,12.8032320601842
+B,GRU,all episodes,87698,"main (Macro F1 on inner validation, all windows)",0.7931993888116035,12.747170138887668,11.797442129631236,13.706458333334922
+B,GRU,patient's first episode,1766,"main (Macro F1 on inner validation, all windows)",0.14552661381653453,11.729432870371966,8.935833333332994,12.804513888888323
+B,ClusterBP v1,all episodes,87698,"main (Macro F1 on inner validation, all windows)",0.7858560058382175,12.751116898149121,11.79848379629766,13.71945023148237
+B,ClusterBP v1,patient's first episode,1766,"main (Macro F1 on inner validation, all windows)",0.1160815402038505,11.00971064814803,9.013761574075033,12.789745370369928
+B,rule: max SBP,all episodes,87698,"main (Macro F1 on inner validation, all windows)",0.5174234304089033,12.775069444443943,11.801331018519704,13.727013888888905
+B,rule: max SBP,patient's first episode,1766,"main (Macro F1 on inner validation, all windows)",0.20668176670441676,11.952291666668316,11.00971064814803,12.979548611110658
